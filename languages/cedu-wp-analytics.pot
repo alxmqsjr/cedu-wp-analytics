@@ -1,0 +1,4526 @@
+# Copyright (C) 2026 Alexandre Marques
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CEdu WP Analytics 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cedu-wp-analytics\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T12:15:37+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: cedu-wp-analytics\n"
+
+#. Plugin Name of the plugin
+#: cedu-wp-analytics.php
+#: admin/class-admin.php:59
+#: includes/class-dados-pessoais.php:39
+#: includes/class-dados-pessoais.php:53
+msgid "CEdu WP Analytics"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: cedu-wp-analytics.php
+msgid "https://github.com/alxmqsjr/cedu-wp-analytics"
+msgstr ""
+
+#. Description of the plugin
+#: cedu-wp-analytics.php
+msgid "Painel de dados do portal para administradores: indicadores, gráficos e tabelas com filtros, e exportação de qualquer recorte em XLSX ou CSV."
+msgstr ""
+
+#. Author of the plugin
+#: cedu-wp-analytics.php
+msgid "Alexandre Marques"
+msgstr ""
+
+#. Author URI of the plugin
+#: cedu-wp-analytics.php
+msgid "https://github.com/alxmqsjr"
+msgstr ""
+
+#: admin/class-admin.php:60
+msgid "CEdu Analytics"
+msgstr ""
+
+#: admin/class-admin.php:110
+msgid "Painel"
+msgstr ""
+
+#: admin/class-admin.php:122
+msgid "Você não tem permissão para acessar esta página."
+msgstr ""
+
+#: admin/class-admin.php:147
+msgid "Páginas do painel"
+msgstr ""
+
+#: admin/class-textos.php:25
+#: admin/class-visao.php:164
+msgid "Carregando…"
+msgstr ""
+
+#: admin/class-textos.php:26
+msgid "Não foi possível carregar os dados."
+msgstr ""
+
+#: admin/class-textos.php:27
+msgid "Nenhum registro com estes filtros."
+msgstr ""
+
+#: admin/class-textos.php:28
+msgid "Todos"
+msgstr ""
+
+#: admin/class-textos.php:29
+msgid "Limpar filtros"
+msgstr ""
+
+#: admin/class-textos.php:30
+#: includes/modulos/class-relatorios.php:101
+msgid "Exportar"
+msgstr ""
+
+#. translators: 1: primeira linha, 2: última linha, 3: total.
+#: admin/class-textos.php:32
+#, php-format
+msgid "%1$s–%2$s de %3$s"
+msgstr ""
+
+#: admin/class-textos.php:33
+msgid "Anterior"
+msgstr ""
+
+#: admin/class-textos.php:34
+msgid "Próxima"
+msgstr ""
+
+#: admin/class-textos.php:35
+msgid "Linhas por página"
+msgstr ""
+
+#: admin/class-textos.php:36
+msgid "Ordenar por esta coluna"
+msgstr ""
+
+#: admin/class-textos.php:37
+#: includes/exportacao/class-exportador.php:311
+#: includes/exportacao/class-exportador.php:312
+#: includes/exportacao/class-exportador.php:375
+#: includes/fontes/class-ambiente.php:323
+#: includes/listas/class-lista-arquivos.php:78
+#: includes/listas/class-lista-arquivos.php:87
+#: includes/listas/class-lista-conteudos.php:266
+#: includes/listas/class-lista-cron.php:78
+#: includes/listas/class-lista-downloads.php:100
+#: includes/listas/class-lista-exportacoes.php:98
+#: includes/listas/class-lista-extensoes.php:58
+#: includes/listas/class-lista-indice.php:94
+#: includes/listas/class-lista-midia.php:131
+#: includes/listas/class-lista-midia.php:153
+#: includes/listas/class-lista-options.php:65
+#: includes/listas/class-lista-plugins.php:106
+#: includes/listas/class-lista-termos.php:94
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:138
+#: includes/perfis/cemaden/class-lista-instituicoes.php:111
+msgid "Sim"
+msgstr ""
+
+#: admin/class-textos.php:38
+#: includes/exportacao/class-exportador.php:311
+#: includes/exportacao/class-exportador.php:312
+#: includes/exportacao/class-exportador.php:375
+#: includes/fontes/class-ambiente.php:324
+#: includes/listas/class-lista-arquivos.php:79
+#: includes/listas/class-lista-arquivos.php:86
+#: includes/listas/class-lista-conteudos.php:267
+#: includes/listas/class-lista-cron.php:79
+#: includes/listas/class-lista-downloads.php:101
+#: includes/listas/class-lista-exportacoes.php:99
+#: includes/listas/class-lista-extensoes.php:59
+#: includes/listas/class-lista-indice.php:95
+#: includes/listas/class-lista-midia.php:132
+#: includes/listas/class-lista-options.php:66
+#: includes/listas/class-lista-plugins.php:107
+#: includes/listas/class-lista-termos.php:95
+#: includes/modulos/class-usuarios.php:374
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:139
+#: includes/perfis/cemaden/class-lista-instituicoes.php:112
+msgid "Não"
+msgstr ""
+
+#: admin/class-textos.php:39
+#: includes/exportacao/class-exportador.php:314
+#: includes/listas/class-lista-exportacoes.php:63
+#: includes/modulos/class-relatorios.php:79
+msgid "Filtros"
+msgstr ""
+
+#: admin/class-textos.php:40
+msgid "Exportar lista"
+msgstr ""
+
+#: admin/class-textos.php:41
+#: includes/class-dados-pessoais.php:132
+#: includes/listas/class-lista-exportacoes.php:59
+msgid "Formato"
+msgstr ""
+
+#: admin/class-textos.php:42
+msgid "XLSX (Excel), com aba de metadados"
+msgstr ""
+
+#: admin/class-textos.php:43
+msgid "CSV (separado por ponto e vírgula), sem metadados"
+msgstr ""
+
+#: admin/class-textos.php:44
+#: includes/exportacao/class-exportador.php:319
+#: includes/listas/class-lista-exportacoes.php:67
+#: includes/modulos/class-relatorios.php:79
+msgid "Colunas"
+msgstr ""
+
+#: admin/class-textos.php:45
+msgid "Marcar todas"
+msgstr ""
+
+#: admin/class-textos.php:46
+msgid "Desmarcar todas"
+msgstr ""
+
+#: admin/class-textos.php:47
+msgid "dado pessoal"
+msgstr ""
+
+#: admin/class-textos.php:48
+msgid "dado sensível"
+msgstr ""
+
+#: admin/class-textos.php:49
+msgid "Exportar anonimizado (sem dados pessoais; identificadores viram códigos)"
+msgstr ""
+
+#: admin/class-textos.php:50
+msgid "Você marcou colunas com dados pessoais. A exportação fica registrada com essa informação."
+msgstr ""
+
+#: admin/class-textos.php:51
+msgid "A exportação usa os filtros e a ordenação atuais da tabela."
+msgstr ""
+
+#: admin/class-textos.php:52
+msgid "Gerar arquivo"
+msgstr ""
+
+#: admin/class-textos.php:53
+msgid "Cancelar"
+msgstr ""
+
+#: admin/class-textos.php:54
+msgid "Fechar"
+msgstr ""
+
+#. translators: 1: linhas processadas, 2: total.
+#: admin/class-textos.php:56
+#, php-format
+msgid "%1$s de %2$s linhas"
+msgstr ""
+
+#: admin/class-textos.php:57
+msgid "Arquivo pronto. O download deve começar sozinho."
+msgstr ""
+
+#: admin/class-textos.php:58
+msgid "Baixar de novo"
+msgstr ""
+
+#: admin/class-textos.php:59
+#: includes/class-relatorios.php:88
+msgid "Escolha pelo menos uma coluna."
+msgstr ""
+
+#: admin/class-textos.php:60
+msgid "A exportação falhou:"
+msgstr ""
+
+#: admin/class-textos.php:61
+msgid "Consultando o wordpress.org…"
+msgstr ""
+
+#: admin/class-textos.php:62
+msgid "Consulta concluída."
+msgstr ""
+
+#: admin/class-textos.php:63
+msgid "Refazendo o índice…"
+msgstr ""
+
+#: admin/class-textos.php:64
+msgid "Índice refeito."
+msgstr ""
+
+#: admin/class-textos.php:65
+msgid "Varrendo a biblioteca de mídia (pode levar um minuto)…"
+msgstr ""
+
+#: admin/class-textos.php:66
+msgid "Varredura concluída."
+msgstr ""
+
+#: admin/class-textos.php:67
+msgid "Verificando os arquivos (pode levar um minuto)…"
+msgstr ""
+
+#: admin/class-textos.php:68
+msgid "Verificação concluída."
+msgstr ""
+
+#: admin/class-textos.php:69
+msgid "Abrir em nova aba"
+msgstr ""
+
+#: admin/class-textos.php:70
+#: includes/exportacao/class-exportador.php:306
+msgid "Relatório"
+msgstr ""
+
+#: admin/class-textos.php:71
+msgid "ver relatórios salvos"
+msgstr ""
+
+#: admin/class-textos.php:72
+msgid "Salvar como relatório"
+msgstr ""
+
+#: admin/class-textos.php:73
+msgid "Guarda os filtros e a ordem da tabela e as colunas, o formato e a anonimização escolhidos acima, para exportar de novo depois. Os dados não são guardados."
+msgstr ""
+
+#: admin/class-textos.php:74
+#: includes/class-dados-pessoais.php:99
+#: includes/listas/class-lista-mensagens.php:43
+#: includes/listas/class-lista-usuarios.php:81
+#: includes/modulos/class-relatorios.php:79
+msgid "Nome"
+msgstr ""
+
+#: admin/class-textos.php:75
+#: includes/class-relatorios.php:84
+msgid "Dê um nome ao relatório."
+msgstr ""
+
+#: admin/class-textos.php:76
+msgid "Salvar relatório"
+msgstr ""
+
+#: admin/class-textos.php:77
+msgid "Relatório salvo."
+msgstr ""
+
+#: admin/class-textos.php:78
+msgid "Encurtando os IPs…"
+msgstr ""
+
+#: admin/class-textos.php:79
+msgid "IPs encurtados."
+msgstr ""
+
+#: admin/class-textos.php:80
+msgid "Falando com o Google…"
+msgstr ""
+
+#: admin/class-textos.php:81
+msgid "Teste concluído."
+msgstr ""
+
+#: admin/class-textos.php:82
+msgid "Coletando os últimos dias (pode levar um minuto)…"
+msgstr ""
+
+#: admin/class-textos.php:83
+msgid "Coleta concluída."
+msgstr ""
+
+#: admin/class-visao.php:69
+msgid "Ver detalhes"
+msgstr ""
+
+#: admin/class-visao.php:115
+#: admin/class-visao.php:140
+msgid "Alerta"
+msgstr ""
+
+#: admin/class-visao.php:115
+#: admin/class-visao.php:140
+msgid "Atenção"
+msgstr ""
+
+#: admin/class-visao.php:133
+msgid "Nenhum alerta no momento."
+msgstr ""
+
+#: admin/class-visao.php:143
+msgid "Ver"
+msgstr ""
+
+#: admin/class-visao.php:165
+msgid "Esta tabela precisa de JavaScript."
+msgstr ""
+
+#: admin/class-visao.php:178
+msgid "Sem dados."
+msgstr ""
+
+#: admin/class-visao.php:228
+msgid "Ver os dados do gráfico"
+msgstr ""
+
+#: admin/class-visao.php:229
+msgid "Período"
+msgstr ""
+
+#: includes/class-atualizador.php:122
+msgid "O pacote baixado não contém o CEdu WP Analytics."
+msgstr ""
+
+#: includes/class-atualizador.php:129
+msgid "Não foi possível preparar a pasta da atualização."
+msgstr ""
+
+#: includes/class-atualizador.php:208
+msgid "Veja as mudanças no repositório."
+msgstr ""
+
+#: includes/class-dados-pessoais.php:82
+msgid "Painel CEdu WP Analytics: acesso"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:86
+#: includes/listas/class-lista-usuarios.php:65
+#: includes/modulos/class-usuarios.php:366
+msgid "Último login"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:95
+msgid "Painel CEdu WP Analytics: relatórios salvos"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:103
+#: includes/class-dados-pessoais.php:128
+#: includes/listas/class-lista-exportacoes.php:55
+#: includes/modulos/class-relatorios.php:79
+msgid "Lista"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:107
+#: includes/listas/class-lista-materiais.php:84
+msgid "Criado em"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:120
+msgid "Painel CEdu WP Analytics: exportações feitas"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:124
+#: includes/listas/class-lista-conteudos.php:208
+#: includes/listas/class-lista-downloads.php:65
+#: includes/listas/class-lista-exportacoes.php:44
+#: includes/listas/class-lista-interesse.php:66
+#: includes/listas/class-lista-mensagens.php:39
+msgid "Data"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:136
+#: includes/exportacao/class-exportador.php:310
+#: includes/listas/class-lista-exportacoes.php:72
+msgid "Linhas"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:140
+#: includes/exportacao/class-exportador.php:311
+#: includes/listas/class-lista-exportacoes.php:76
+msgid "Anonimizada"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:141
+#: includes/google/class-cliente.php:100
+msgid "sim"
+msgstr ""
+
+#: includes/class-dados-pessoais.php:141
+msgid "não"
+msgstr ""
+
+#. translators: %d: quantidade.
+#: includes/class-dados-pessoais.php:178
+#, php-format
+msgid "CEdu WP Analytics: %d registros de exportação feitos por esta pessoa foram mantidos, para prestação de contas sobre o uso de dados pessoais; são apagados automaticamente após 5 anos."
+msgstr ""
+
+#: includes/class-plugin.php:82
+msgid "O CEdu WP Analytics é usado só por administradores. Ele registra cada exportação feita no painel (quem exportou, quando, qual lista, quais filtros e colunas e quantas linhas), para prestação de contas. Os arquivos exportados não ficam guardados no servidor: as partes temporárias são apagadas depois do download ou em até duas horas."
+msgstr ""
+
+#: includes/class-plugin.php:83
+msgid "O plugin também guarda a data do último login de cada usuário (sem IP e sem histórico), para mostrar aos administradores quais contas estão ativas. A data é apagada quando o plugin é desinstalado."
+msgstr ""
+
+#: includes/class-plugin.php:84
+msgid "Para estatísticas, o plugin conta por dia os logins com sucesso e com falha, os termos buscados no site e os endereços de páginas não encontradas. Essas contagens não guardam IP, navegador nem nome de usuário; termos de busca que parecem e-mail, CPF ou telefone são trocados por um marcador, e buscas e endereços são apagados depois de 24 meses."
+msgstr ""
+
+#: includes/class-plugin.php:85
+msgid "Se configurado, o plugin lê relatórios agregados do Google Analytics 4 e do Google Search Console (totais por dia, páginas, origens, dispositivos, estados, cidades e consultas de busca) com uma conta de serviço só de leitura, e os guarda no banco do site. Nenhum dado de visitante individual é lido ou guardado; consultas que parecem e-mail, CPF ou telefone são trocadas por um marcador. A coleta de dados dos visitantes continua sendo feita pela tag do Google Analytics, sujeita ao consentimento de cookies."
+msgstr ""
+
+#: includes/class-registros.php:81
+msgid "(termo com e-mail)"
+msgstr ""
+
+#: includes/class-registros.php:85
+msgid "(termo com número de documento ou telefone)"
+msgstr ""
+
+#: includes/class-registros.php:142
+msgid "(acesso direto)"
+msgstr ""
+
+#: includes/class-registros.php:145
+msgid "(link do próprio site)"
+msgstr ""
+
+#: includes/class-relatorios.php:80
+#: includes/class-rest.php:307
+#: includes/class-rest.php:351
+#: includes/exportacao/class-exportador.php:122
+#: includes/exportacao/class-exportador.php:236
+msgid "Lista não encontrada."
+msgstr ""
+
+#: includes/class-relatorios.php:110
+msgid "Não foi possível salvar o relatório."
+msgstr ""
+
+#: includes/class-relatorios.php:228
+msgid "Sem permissão."
+msgstr ""
+
+#: includes/class-rest.php:403
+msgid "O Download Monitor não está disponível."
+msgstr ""
+
+#: includes/exportacao/class-escritor-xlsx.php:63
+msgid "Campo"
+msgstr ""
+
+#: includes/exportacao/class-escritor-xlsx.php:63
+msgid "Valor"
+msgstr ""
+
+#: includes/exportacao/class-escritor-xlsx.php:69
+msgid "Dados"
+msgstr ""
+
+#: includes/exportacao/class-escritor-xlsx.php:70
+msgid "Metadados"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:52
+msgid "Formato inválido."
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:57
+msgid "Escolha pelo menos uma coluna que possa ser exportada."
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:95
+msgid "Não foi possível registrar a exportação."
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:223
+msgid "Você não tem permissão para baixar esta exportação."
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:231
+msgid "Esta exportação não está disponível. As exportações ficam disponíveis por duas horas; gere de novo."
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:248
+msgid "Esta exportação não está mais disponível. As exportações ficam disponíveis por duas horas; gere de novo."
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:307
+msgid "Site"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:308
+msgid "Gerado em"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:309
+msgid "Gerado por"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:312
+msgid "Inclui dados pessoais"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:313
+msgid "Ordenação"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:314
+#: includes/listas/class-lista-exportacoes.php:188
+msgid "Nenhum"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:320
+msgid "Exportação nº"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:321
+msgid "Gerado com"
+msgstr ""
+
+#: includes/exportacao/class-exportador.php:395
+msgid "Exportação não encontrada."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:32
+msgid "Versões"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:33
+msgid "Limites do PHP"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:34
+#: includes/fontes/class-ambiente.php:110
+msgid "Banco de dados"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:35
+msgid "Armazenamento"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:36
+msgid "Configuração"
+msgstr ""
+
+#. translators: %s: nova versão do WordPress.
+#: includes/fontes/class-ambiente.php:100
+#, php-format
+msgid "Há uma atualização do WordPress disponível (%s)."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:107
+msgid "Versão do PHP sem suporte de segurança. Atualize para 8.1 ou superior."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:113
+msgid "Servidor web"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:113
+msgid "não informado"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:115
+msgid "Interface do PHP"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:148
+msgid "Memória máxima de cada requisição do PHP. O recomendado é pelo menos 128M."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:151
+msgid "Memória usada no painel administrativo."
+msgstr ""
+
+#. translators: %s: limite configurado.
+#: includes/fontes/class-ambiente.php:154
+#: includes/modulos/class-conteudo.php:159
+msgid "sem limite"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:193
+msgid "Tamanho do banco"
+msgstr ""
+
+#. translators: %s: quantidade de tabelas.
+#: includes/fontes/class-ambiente.php:193
+#, php-format
+msgid "%s tabela"
+msgid_plural "%s tabelas"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade de tabelas.
+#: includes/fontes/class-ambiente.php:193
+msgid "No MySQL 8, o tamanho das tabelas pode estar defasado em até 24 horas (estatísticas em cache)."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:195
+msgid "Options carregadas em toda página (autoload)"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:198
+msgid "Acima de 800 KB, o carregamento das options começa a pesar em todas as páginas."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:201
+msgid "Transients"
+msgstr ""
+
+#. translators: 1: total, 2: vencidos.
+#: includes/fontes/class-ambiente.php:203
+#, php-format
+msgid "%1$s com validade, %2$s vencidos"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:205
+msgid "Transients vencidos são apagados pelo WordPress uma vez por dia."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:207
+msgid "Conjunto de caracteres"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:207
+msgid "padrão"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:208
+msgid "Prefixo das tabelas"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:223
+#: includes/fontes/class-ambiente.php:229
+msgid "Espaço livre no disco"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:226
+msgid "Espaço livre na partição do WordPress."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:229
+msgid "indisponível neste servidor"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:234
+#: includes/modulos/class-visao-geral.php:66
+msgid "Biblioteca de mídia"
+msgstr ""
+
+#. translators: 1: tamanho, 2: quantidade de anexos.
+#: includes/fontes/class-ambiente.php:236
+#, php-format
+msgid "%1$s em %2$s anexos"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:238
+msgid "Soma do tamanho dos arquivos originais registrado em cada anexo (sem as miniaturas). Atualizado a cada 12 horas."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:242
+msgid "Pasta de uploads"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:329
+msgid "Erros exibidos na tela"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:332
+msgid "Com WP_DEBUG ligado e WP_DEBUG_DISPLAY ligado, mensagens de erro (com caminhos do servidor) aparecem para os visitantes."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:336
+msgid "Editor de arquivos do painel desligado (DISALLOW_FILE_EDIT)"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:339
+msgid "O editor de temas e plugins do painel permite alterar código PHP pelo navegador. É recomendado desligá-lo."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:341
+msgid "Instalação e atualização pelo painel bloqueadas (DISALLOW_FILE_MODS)"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:343
+msgid "Endereço com HTTPS"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:348
+msgid "WP-Cron pelas visitas"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:349
+msgid "Desligado (cron do servidor)"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:349
+msgid "Ligado"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:353
+msgid "Eventos do WP-Cron atrasados (mais de 1 hora)"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:356
+msgid "Eventos que deveriam ter rodado há mais de uma hora. Veja a lista de eventos do WP-Cron abaixo."
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:358
+msgid "Cache de objetos persistente"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:359
+msgid "Tipo de ambiente"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:360
+msgid "Fuso horário"
+msgstr ""
+
+#: includes/fontes/class-ambiente.php:361
+msgid "Idioma"
+msgstr ""
+
+#: includes/fontes/class-banco.php:96
+msgid "Fora do prefixo do WordPress"
+msgstr ""
+
+#: includes/fontes/class-banco.php:98
+msgid "Desconhecida"
+msgstr ""
+
+#: includes/fontes/class-cron.php:40
+msgid "Uma vez"
+msgstr ""
+
+#: includes/fontes/class-formularios.php:87
+msgid "E-mail enviado"
+msgstr ""
+
+#: includes/fontes/class-formularios.php:88
+msgid "E-mail falhou"
+msgstr ""
+
+#: includes/fontes/class-formularios.php:89
+#: includes/modulos/class-conteudo.php:486
+msgid "Spam"
+msgstr ""
+
+#: includes/fontes/class-formularios.php:90
+msgid "Sem registro"
+msgstr ""
+
+#: includes/fontes/class-formularios.php:125
+msgid "(sem formulário)"
+msgstr ""
+
+#. translators: %d: id do formulário.
+#: includes/fontes/class-formularios.php:145
+#, php-format
+msgid "Formulário removido (#%d)"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:40
+msgid "Arquivo do núcleo modificado"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:41
+msgid "Arquivo do núcleo ausente"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:42
+msgid "PHP que não é do núcleo em wp-admin ou wp-includes"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:43
+msgid "Arquivo executável em uploads"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:44
+msgid "Configuração do servidor em uploads (.htaccess, .user.ini)"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:45
+msgid "PHP alterado nos últimos 30 dias"
+msgstr ""
+
+#: includes/fontes/class-integridade.php:196
+msgid "Não foi possível obter as somas de verificação do wordpress.org; o núcleo não foi verificado."
+msgstr ""
+
+#: includes/fontes/class-integridade.php:216
+msgid "A pasta de uploads não foi percorrida até o fim dentro do tempo limite."
+msgstr ""
+
+#: includes/fontes/class-integridade.php:238
+msgid "A pasta wp-content não foi percorrida até o fim dentro do tempo limite."
+msgstr ""
+
+#. translators: 1: total, 2: limite.
+#: includes/fontes/class-integridade.php:246
+#, php-format
+msgid "%1$s arquivos PHP mudaram nos últimos 30 dias; a lista mostra os %2$s mais recentes (uma atualização de plugin altera centenas de uma vez)."
+msgstr ""
+
+#: includes/fontes/class-midia.php:111
+msgid "Imagem"
+msgstr ""
+
+#: includes/fontes/class-midia.php:112
+msgid "PDF"
+msgstr ""
+
+#: includes/fontes/class-midia.php:113
+#: includes/modulos/class-acessos.php:259
+msgid "Vídeo"
+msgstr ""
+
+#: includes/fontes/class-midia.php:114
+msgid "Áudio"
+msgstr ""
+
+#: includes/fontes/class-midia.php:115
+msgid "Documento"
+msgstr ""
+
+#: includes/fontes/class-midia.php:116
+msgid "Compactado"
+msgstr ""
+
+#: includes/fontes/class-midia.php:117
+msgid "Outro"
+msgstr ""
+
+#: includes/fontes/class-usuarios.php:45
+msgid "Entrou nos últimos 90 dias"
+msgstr ""
+
+#: includes/fontes/class-usuarios.php:46
+msgid "Entrou nos últimos 12 meses"
+msgstr ""
+
+#: includes/fontes/class-usuarios.php:47
+msgid "Sem entrar há mais de 12 meses"
+msgstr ""
+
+#. translators: %s: data em que o registro de login começou.
+#: includes/fontes/class-usuarios.php:49
+#, php-format
+msgid "Sem login registrado desde %s"
+msgstr ""
+
+#. translators: %s: data em que o registro de login começou.
+#: includes/fontes/class-usuarios.php:49
+msgid "Sem login registrado"
+msgstr ""
+
+#: includes/fontes/class-usuarios.php:50
+msgid "Nunca entrou (aproximado)"
+msgstr ""
+
+#: includes/fontes/class-usuarios.php:99
+msgid "(sem papel)"
+msgstr ""
+
+#: includes/geo/class-mapa.php:113
+msgid "● município (tamanho pela quantidade)"
+msgstr ""
+
+#: includes/google/class-cliente.php:86
+msgid "Extensão OpenSSL do PHP"
+msgstr ""
+
+#: includes/google/class-cliente.php:88
+msgid "disponível"
+msgstr ""
+
+#: includes/google/class-cliente.php:88
+msgid "ausente: peça ao servidor para ativar"
+msgstr ""
+
+#: includes/google/class-cliente.php:93
+msgid "constante não definida"
+msgstr ""
+
+#: includes/google/class-cliente.php:93
+msgid "arquivo não encontrado"
+msgstr ""
+
+#: includes/google/class-cliente.php:93
+msgid "arquivo encontrado"
+msgstr ""
+
+#: includes/google/class-cliente.php:93
+msgid "o PHP não consegue ler o arquivo"
+msgstr ""
+
+#: includes/google/class-cliente.php:98
+msgid "Chave fora da pasta pública"
+msgstr ""
+
+#: includes/google/class-cliente.php:100
+msgid "a chave está dentro da pasta do WordPress e pode ser baixada pela web: mova-a para fora. O painel não a usa enquanto estiver ali."
+msgstr ""
+
+#: includes/google/class-cliente.php:104
+msgid "Conteúdo da chave"
+msgstr ""
+
+#. translators: %s: e-mail da conta de serviço.
+#: includes/google/class-cliente.php:107
+#, php-format
+msgid "conta de serviço %s"
+msgstr ""
+
+#. translators: %s: id da propriedade.
+#: includes/google/class-cliente.php:114
+#, php-format
+msgid "propriedade %s"
+msgstr ""
+
+#. translators: %s: id da propriedade.
+#: includes/google/class-cliente.php:114
+msgid "não definida ou inválida (só números)"
+msgstr ""
+
+#: includes/google/class-cliente.php:119
+msgid "não definida ou inválida (sc-domain:dominio ou URL terminada em /)"
+msgstr ""
+
+#: includes/google/class-cliente.php:142
+msgid "Chave da conta de serviço não encontrada."
+msgstr ""
+
+#: includes/google/class-cliente.php:146
+msgid "A chave está dentro da pasta pública do site."
+msgstr ""
+
+#: includes/google/class-cliente.php:151
+msgid "O arquivo não é uma chave JSON de conta de serviço."
+msgstr ""
+
+#: includes/google/class-cliente.php:207
+msgid "Não foi possível assinar o pedido com a chave da conta de serviço."
+msgstr ""
+
+#: includes/google/class-cliente.php:223
+msgid "O Google não devolveu um token de acesso."
+msgstr ""
+
+#: includes/google/class-cliente.php:243
+msgid "Endereço fora das APIs do Google."
+msgstr ""
+
+#: includes/google/class-cliente.php:257
+msgid "Falha de rede ao falar com o Google:"
+msgstr ""
+
+#. translators: 1: código HTTP, 2: mensagem do Google.
+#: includes/google/class-cliente.php:264
+#, php-format
+msgid "O Google respondeu %1$d: %2$s"
+msgstr ""
+
+#: includes/google/class-coleta.php:126
+#: includes/listas/class-lista-usuarios.php:128
+#: includes/modulos/class-campanhas.php:346
+#: includes/modulos/class-usuarios.php:201
+#: includes/modulos/class-usuarios.php:208
+#: includes/perfis/cemaden/class-modulo-acervo.php:233
+#: includes/perfis/cemaden/class-modulo-rede.php:100
+msgid "(não informado)"
+msgstr ""
+
+#: includes/google/class-coleta.php:485
+#: includes/google/class-coleta.php:489
+#: includes/modulos/class-acessos.php:455
+msgid "conexão funcionando"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:27
+#: includes/modulos/class-seguranca.php:124
+msgid "Arquivos para conferir"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:32
+msgid "\"Funções de webshell\" marca arquivos com eval de texto codificado, execução de comandos ou código vindo direto do formulário: é um sinal para abrir o arquivo, não uma prova. \"Index.php vazio\" são arquivos que plugins criam para impedir a listagem de pastas."
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:39
+#: includes/listas/class-lista-arquivos.php:70
+msgid "Verificação"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:43
+#: includes/listas/class-lista-midia.php:71
+#: includes/listas/class-lista-plugins.php:96
+msgid "Arquivo"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:47
+msgid "Modificado em"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:51
+#: includes/listas/class-lista-options.php:43
+msgid "Tamanho (KB)"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:55
+#: includes/listas/class-lista-arquivos.php:75
+msgid "Funções de webshell"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:59
+#: includes/listas/class-lista-arquivos.php:83
+msgid "Index.php vazio"
+msgstr ""
+
+#: includes/listas/class-lista-arquivos.php:91
+msgid "Buscar caminho"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:27
+#: includes/listas/class-lista-municipios.php:89
+#: includes/modulos/class-campanhas.php:41
+#: includes/modulos/class-campanhas.php:182
+#: includes/modulos/class-campanhas.php:241
+msgid "Campanhas"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:32
+msgid "Campanhas enviadas em todas as edições. Os dados de contato e os dados sensíveis não aparecem na tela: são lidos na origem só quando escolhidos na exportação."
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:79
+#: includes/listas/class-lista-campanhas.php:129
+#: includes/listas/class-lista-interesse.php:62
+#: includes/listas/class-lista-interesse.php:109
+#: includes/listas/class-lista-municipios.php:106
+#: includes/listas/class-lista-qualidade.php:82
+#: includes/listas/class-lista-qualidade.php:112
+#: includes/modulos/class-campanhas.php:149
+msgid "Edição"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:81
+msgid "Enviada em"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:84
+#: includes/listas/class-lista-conteudos.php:190
+#: includes/listas/class-lista-midia.php:67
+msgid "Título"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:85
+#: includes/listas/class-lista-interesse.php:70
+#: includes/listas/class-lista-usuarios.php:75
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:71
+#: includes/perfis/cemaden/class-lista-instituicoes.php:71
+msgid "Instituição"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:86
+#: includes/modulos/class-campanhas.php:454
+msgid "Tipo de proponente"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:87
+#: includes/listas/class-lista-campanhas.php:139
+#: includes/listas/class-lista-interesse.php:74
+#: includes/listas/class-lista-interesse.php:124
+#: includes/listas/class-lista-municipios.php:86
+#: includes/listas/class-lista-municipios.php:116
+#: includes/listas/class-lista-qualidade.php:90
+#: includes/listas/class-lista-usuarios.php:77
+#: includes/listas/class-lista-usuarios.php:137
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:75
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:130
+#: includes/perfis/cemaden/class-lista-instituicoes.php:73
+#: includes/perfis/cemaden/class-lista-instituicoes.php:135
+msgid "UF"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:88
+#: includes/listas/class-lista-interesse.php:78
+#: includes/listas/class-lista-municipios.php:87
+#: includes/listas/class-lista-qualidade.php:94
+#: includes/listas/class-lista-usuarios.php:78
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:79
+#: includes/perfis/cemaden/class-lista-instituicoes.php:74
+msgid "Município"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:89
+#: includes/listas/class-lista-campanhas.php:134
+#: includes/listas/class-lista-municipios.php:88
+#: includes/listas/class-lista-municipios.php:111
+#: includes/listas/class-lista-usuarios.php:79
+#: includes/listas/class-lista-usuarios.php:131
+#: includes/perfis/cemaden/class-lista-instituicoes.php:75
+#: includes/perfis/cemaden/class-lista-instituicoes.php:130
+msgid "Região"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:90
+#: includes/listas/class-lista-campanhas.php:149
+msgid "Premiação"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:91
+#: includes/modulos/class-campanhas.php:455
+msgid "Eixos temáticos"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:92
+msgid "Tipo de atividade"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:93
+msgid "Categoria"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:94
+msgid "Diz ser da Rede"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:96
+msgid "Pontuação"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:101
+msgid "Imagens"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:106
+msgid "Tem vídeo"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:110
+msgid "Situação do post"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:112
+#: includes/listas/class-lista-municipios.php:95
+#: includes/perfis/cemaden/class-lista-instituicoes.php:78
+msgid "Código IBGE"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:116
+#: includes/perfis/cemaden/class-lista-instituicoes.php:76
+#: includes/perfis/cemaden/class-lista-instituicoes.php:140
+#: includes/perfis/cemaden/class-modulo-rede.php:185
+msgid "Origem do local"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:117
+msgid "Como a instituição foi identificada"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:126
+msgid "(sem premiação)"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:141
+#: includes/listas/class-lista-interesse.php:126
+#: includes/modulos/class-usuarios.php:177
+#: includes/perfis/cemaden/class-modulo-rede.php:102
+msgid "(sem local)"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:144
+msgid "Proponente"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:155
+#: includes/listas/class-lista-interesse.php:82
+msgid "Eixo temático"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:162
+#: includes/listas/class-lista-indice.php:154
+#: includes/listas/class-lista-interesse.php:129
+#: includes/listas/class-lista-qualidade.php:117
+msgid "Fonte"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:167
+msgid "Enviada de"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:172
+#: includes/listas/class-lista-conteudos.php:281
+#: includes/listas/class-lista-downloads.php:129
+#: includes/listas/class-lista-google.php:185
+#: includes/listas/class-lista-mensagens.php:105
+#: includes/listas/class-lista-midia.php:166
+#: includes/listas/class-lista-usuarios.php:148
+#: includes/perfis/cemaden/class-lista-eventos.php:91
+msgid "até"
+msgstr ""
+
+#: includes/listas/class-lista-campanhas.php:177
+msgid "Buscar título, instituição ou município"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:118
+#: includes/listas/class-lista-plugins.php:186
+#: includes/perfis/cemaden/class-lista-eventos.php:122
+msgid "Publicado"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:119
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:170
+#: includes/perfis/cemaden/class-lista-eventos.php:123
+#: includes/perfis/cemaden/class-lista-instituicoes.php:121
+#: includes/perfis/cemaden/class-lista-instituicoes.php:200
+msgid "Rascunho"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:120
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:171
+#: includes/perfis/cemaden/class-lista-eventos.php:125
+msgid "Pendente"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:121
+#: includes/perfis/cemaden/class-lista-eventos.php:124
+msgid "Privado"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:122
+msgid "Agendado"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:133
+msgid "Conteúdos"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:138
+msgid "Todos os conteúdos dos tipos públicos, de qualquer status (menos lixeira). \"Dias sem edição\" conta desde a última modificação."
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:186
+#: includes/listas/class-lista-downloads.php:60
+#: includes/listas/class-lista-materiais.php:72
+#: includes/listas/class-lista-midia.php:63
+#: includes/listas/class-lista-usuarios.php:56
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:46
+#: includes/perfis/cemaden/class-lista-eventos.php:50
+#: includes/perfis/cemaden/class-lista-instituicoes.php:67
+msgid "Id"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:194
+#: includes/listas/class-lista-conteudos.php:253
+#: includes/listas/class-lista-midia.php:76
+#: includes/listas/class-lista-midia.php:136
+#: includes/listas/class-lista-plugins.php:49
+#: includes/listas/class-lista-plugins.php:124
+#: includes/listas/class-lista-qualidade.php:78
+#: includes/perfis/cemaden/class-lista-instituicoes.php:72
+#: includes/perfis/cemaden/class-lista-instituicoes.php:125
+msgid "Tipo"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:198
+#: includes/listas/class-lista-conteudos.php:258
+#: includes/listas/class-lista-materiais.php:80
+#: includes/listas/class-lista-materiais.php:125
+msgid "Status"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:202
+#: includes/listas/class-lista-plugins.php:91
+#: includes/listas/class-lista-temas.php:52
+msgid "Autor"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:212
+msgid "Modificado"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:217
+msgid "Dias sem edição"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:221
+#: includes/listas/class-lista-conteudos.php:263
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:84
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:135
+msgid "Imagem destacada"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:225
+msgid "Revisões"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:230
+#: includes/modulos/class-conteudo.php:470
+#: includes/modulos/class-conteudo.php:508
+msgid "Comentários"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:242
+#: includes/listas/class-lista-indice.php:164
+#: includes/listas/class-lista-mensagens.php:72
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:93
+#: includes/perfis/cemaden/class-lista-instituicoes.php:93
+msgid "Link"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:271
+msgid "Sem edição há pelo menos (dias)"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:276
+#: includes/listas/class-lista-downloads.php:124
+msgid "Data de"
+msgstr ""
+
+#: includes/listas/class-lista-conteudos.php:286
+msgid "Buscar título ou autor"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:27
+msgid "Eventos do WP-Cron"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:32
+msgid "\"Sem função\" quer dizer que nenhum código registrou o gancho nesta requisição. Pode ser resto de plugin removido, mas alguns plugins só registram a função durante a execução do cron."
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:39
+msgid "Gancho"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:43
+msgid "Próxima execução"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:47
+msgid "Recorrência"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:51
+msgid "Intervalo (horas)"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:56
+#: includes/listas/class-lista-cron.php:88
+msgid "Atrasado"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:60
+msgid "Atraso (min)"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:64
+#: includes/listas/class-lista-cron.php:93
+msgid "Tem função"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:68
+msgid "Argumentos"
+msgstr ""
+
+#: includes/listas/class-lista-cron.php:83
+msgid "Buscar gancho"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:27
+msgid "Registro de downloads"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:32
+msgid "Cada download registrado pelo Download Monitor. O IP e o navegador não aparecem nem na exportação; \"Robô\" é deduzido do navegador informado."
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:69
+#: includes/listas/class-lista-downloads.php:109
+#: includes/listas/class-lista-materiais.php:76
+msgid "Material"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:73
+msgid "Id do material"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:78
+#: includes/listas/class-lista-extensoes.php:45
+#: includes/listas/class-lista-plugins.php:57
+#: includes/listas/class-lista-temas.php:44
+#: includes/modulos/class-plugins-tema.php:100
+msgid "Versão"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:82
+#: includes/listas/class-lista-downloads.php:119
+msgid "Usuário logado"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:86
+#: includes/listas/class-lista-downloads.php:114
+msgid "Robô"
+msgstr ""
+
+#: includes/listas/class-lista-downloads.php:90
+#: includes/listas/class-lista-exportacoes.php:84
+#: includes/listas/class-lista-mensagens.php:63
+#: includes/listas/class-lista-mensagens.php:95
+#: includes/listas/class-lista-plugins.php:53
+#: includes/listas/class-lista-plugins.php:116
+#: includes/listas/class-lista-usuarios.php:68
+#: includes/listas/class-lista-usuarios.php:121
+#: includes/modulos/class-buscas.php:234
+#: includes/modulos/class-conteudo.php:472
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:55
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:110
+#: includes/perfis/cemaden/class-lista-eventos.php:59
+#: includes/perfis/cemaden/class-lista-instituicoes.php:82
+#: includes/perfis/cemaden/class-lista-instituicoes.php:117
+msgid "Situação"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:28
+msgid "Registro de exportações"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:33
+msgid "Toda exportação feita no painel, por qualquer administrador. O registro é guardado por cinco anos; os arquivos não ficam no servidor."
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:40
+msgid "Nº"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:48
+msgid "Administrador"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:80
+#: includes/listas/class-lista-exportacoes.php:118
+msgid "Com dados pessoais"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:88
+msgid "Baixada em"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:103
+#: includes/listas/class-lista-extensoes.php:63
+#: includes/listas/class-lista-plugins.php:111
+#: includes/listas/class-lista-tabelas.php:98
+msgid "Buscar"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:108
+#: includes/listas/class-lista-google.php:180
+#: includes/listas/class-lista-mensagens.php:100
+msgid "De"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:113
+msgid "Até"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:137
+msgid "Incompleta"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:138
+msgid "Gerada, não baixada"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:139
+msgid "Baixada"
+msgstr ""
+
+#: includes/listas/class-lista-exportacoes.php:140
+msgid "Expirada"
+msgstr ""
+
+#: includes/listas/class-lista-extensoes.php:30
+msgid "Extensões do PHP"
+msgstr ""
+
+#: includes/listas/class-lista-extensoes.php:37
+#: includes/listas/class-lista-midia.php:80
+msgid "Extensão"
+msgstr ""
+
+#: includes/listas/class-lista-extensoes.php:41
+#: includes/listas/class-lista-extensoes.php:68
+msgid "Carregada"
+msgstr ""
+
+#: includes/listas/class-lista-extensoes.php:49
+msgid "Recomendada pelo WordPress"
+msgstr ""
+
+#: includes/listas/class-lista-extensoes.php:73
+msgid "Recomendada"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:64
+msgid "Buscas no Google que mostraram o site"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:66
+msgid "Páginas do site nos resultados do Google"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:68
+msgid "Páginas mais vistas (GA4)"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:75
+msgid "Somatório do período escolhido (padrão: últimos 90 dias). Posição é a média ponderada pelas impressões. Por dia, o painel guarda as 300 chaves com mais impressões; o resto entra em \"(outros)\". O Google omite consultas raras."
+msgstr ""
+
+#: includes/listas/class-lista-google.php:76
+msgid "Visualizações somadas no período escolhido (padrão: últimos 90 dias). Por dia, o painel guarda as 300 páginas mais vistas; o resto entra em \"(outros)\". O GA4 só conta quem aceitou os cookies de estatística."
+msgstr ""
+
+#: includes/listas/class-lista-google.php:126
+msgid "Consulta"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:126
+msgid "Página"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:134
+msgid "Visualizações"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:138
+msgid "Dias com visita"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:142
+#: includes/listas/class-lista-google.php:169
+msgid "Último dia"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:153
+#: includes/modulos/class-acessos.php:315
+msgid "Cliques"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:157
+#: includes/modulos/class-acessos.php:320
+msgid "Impressões"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:161
+msgid "CTR (%)"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:165
+#: includes/modulos/class-acessos.php:330
+msgid "Posição média"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:190
+msgid "Buscar consulta"
+msgstr ""
+
+#: includes/listas/class-lista-google.php:190
+msgid "Buscar endereço"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:47
+msgid "Responsável"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:48
+#: includes/listas/class-lista-mensagens.php:49
+#: includes/listas/class-lista-usuarios.php:82
+#: includes/modulos/class-acessos.php:256
+msgid "E-mail"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:49
+#: includes/listas/class-lista-usuarios.php:83
+msgid "Telefone"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:50
+#: includes/listas/class-lista-usuarios.php:84
+msgid "CPF"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:51
+msgid "Cargo ou função"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:52
+msgid "Identidade de gênero"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:53
+msgid "Raça/cor"
+msgstr ""
+
+#: includes/listas/class-lista-indice.php:159
+msgid "Id na fonte"
+msgstr ""
+
+#: includes/listas/class-lista-interesse.php:27
+msgid "Manifestações de interesse"
+msgstr ""
+
+#: includes/listas/class-lista-interesse.php:32
+msgid "\"Enviou campanha\" compara o e-mail da manifestação com os e-mails das campanhas da mesma edição. \"Usuário do portal\" indica que o e-mail tem cadastro no site."
+msgstr ""
+
+#: includes/listas/class-lista-interesse.php:87
+msgid "Momento da campanha"
+msgstr ""
+
+#: includes/listas/class-lista-interesse.php:92
+#: includes/listas/class-lista-interesse.php:114
+msgid "Enviou campanha"
+msgstr ""
+
+#: includes/listas/class-lista-interesse.php:96
+#: includes/listas/class-lista-interesse.php:119
+msgid "Usuário do portal"
+msgstr ""
+
+#: includes/listas/class-lista-interesse.php:134
+#: includes/perfis/cemaden/class-lista-instituicoes.php:155
+msgid "Buscar instituição ou município"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:27
+msgid "Materiais para download"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:32
+msgid "\"Contador do plugin\" é o total que o Download Monitor mostra, com robôs. As outras colunas vêm do registro detalhado, sem robôs."
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:89
+msgid "Contador do plugin"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:93
+msgid "Downloads (sem robôs)"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:97
+#: includes/modulos/class-downloads.php:148
+msgid "Últimos 30 dias"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:101
+#: includes/modulos/class-downloads.php:152
+msgid "Últimos 12 meses"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:105
+#: includes/modulos/class-downloads.php:165
+msgid "Por usuários logados"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:110
+msgid "Último download"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:114
+#: includes/listas/class-lista-midia.php:121
+#: includes/listas/class-lista-termos.php:74
+#: includes/listas/class-lista-usuarios.php:86
+msgid "Link no painel"
+msgstr ""
+
+#: includes/listas/class-lista-materiais.php:130
+msgid "Buscar material"
+msgstr ""
+
+#: includes/listas/class-lista-mensagens.php:27
+msgid "Mensagens recebidas"
+msgstr ""
+
+#: includes/listas/class-lista-mensagens.php:32
+msgid "O nome abre a mensagem no Flamingo. O texto da mensagem não é lido pelo painel."
+msgstr ""
+
+#: includes/listas/class-lista-mensagens.php:55
+#: includes/listas/class-lista-mensagens.php:90
+msgid "Formulário"
+msgstr ""
+
+#: includes/listas/class-lista-mensagens.php:59
+msgid "Assunto"
+msgstr ""
+
+#: includes/listas/class-lista-mensagens.php:67
+#: includes/listas/class-lista-plugins.php:45
+msgid "Plugin"
+msgstr ""
+
+#: includes/listas/class-lista-mensagens.php:110
+msgid "Buscar nome, e-mail ou assunto"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:27
+msgid "Arquivos da biblioteca de mídia"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:32
+msgid "O tamanho inclui as miniaturas geradas pelo WordPress. \"Não anexado\" quer dizer que o arquivo não está ligado a um conteúdo; ele ainda pode estar em uso dentro de algum texto."
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:85
+msgid "Enviado em"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:89
+msgid "Tamanho (MB)"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:93
+#: includes/listas/class-lista-midia.php:141
+msgid "Anexado"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:97
+msgid "Tipo do conteúdo"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:102
+msgid "Anexado a"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:106
+#: includes/listas/class-lista-midia.php:146
+msgid "Arquivo no disco"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:111
+msgid "Imagem sem texto alternativo"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:116
+msgid "Dimensões"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:151
+msgid "Sem texto alternativo"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:156
+#: includes/listas/class-lista-tabelas.php:108
+msgid "Tamanho mínimo (MB)"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:161
+msgid "Enviado de"
+msgstr ""
+
+#: includes/listas/class-lista-midia.php:171
+msgid "Buscar título, arquivo ou conteúdo"
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:27
+msgid "Municípios alcançados"
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:32
+msgid "Municípios com pelo menos uma campanha cujo local foi reconhecido. Filtre por edição para ver o alcance de cada ano."
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:90
+msgid "Edições"
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:91
+#: includes/modulos/class-campanhas.php:194
+msgid "Instituições identificadas"
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:92
+msgid "Primeira edição"
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:93
+msgid "Última edição"
+msgstr ""
+
+#: includes/listas/class-lista-municipios.php:121
+msgid "Buscar município"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:27
+msgid "Options do WordPress"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:32
+msgid "Nome e tamanho de cada option (o conteúdo não é exibido). As carregadas em toda página (autoload) pesam no tempo de resposta."
+msgstr ""
+
+#: includes/listas/class-lista-options.php:39
+msgid "Option"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:47
+#: includes/listas/class-lista-options.php:75
+msgid "Autoload"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:51
+#: includes/listas/class-lista-options.php:80
+msgid "Transient"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:55
+msgid "Valor da coluna autoload"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:70
+msgid "Buscar no nome"
+msgstr ""
+
+#: includes/listas/class-lista-options.php:85
+msgid "Tamanho mínimo (KB)"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:33
+msgid "Plugins"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:38
+msgid "\"Parado\" é um plugin sem atualização no wordpress.org há mais de dois anos. Plugins que declaram outro servidor de atualização (Update URI) não são consultados."
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:61
+#: includes/listas/class-lista-temas.php:48
+msgid "Atualização disponível"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:65
+msgid "No wordpress.org"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:69
+msgid "Última versão publicada em"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:73
+msgid "Dias sem atualização"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:77
+#: includes/listas/class-lista-plugins.php:139
+msgid "Parado"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:81
+msgid "Testado até o WordPress"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:86
+msgid "Atualização automática"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:119
+#: includes/listas/class-lista-plugins.php:199
+#: includes/listas/class-lista-plugins.php:232
+#: includes/listas/class-lista-temas.php:68
+#: includes/modulos/class-usuarios.php:374
+msgid "Ativo"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:120
+#: includes/listas/class-lista-plugins.php:199
+#: includes/listas/class-lista-temas.php:72
+msgid "Inativo"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:127
+#: includes/listas/class-lista-plugins.php:165
+#: includes/listas/class-lista-plugins.php:171
+#: includes/listas/class-lista-plugins.php:227
+msgid "Comum"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:128
+#: includes/listas/class-lista-plugins.php:166
+msgid "Obrigatório (mu-plugin)"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:129
+#: includes/listas/class-lista-plugins.php:167
+msgid "Drop-in"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:133
+#: includes/modulos/class-plugins-tema.php:65
+msgid "Com atualização pendente"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:182
+msgid "Não consultado"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:184
+msgid "Fora do wordpress.org (Update URI)"
+msgstr ""
+
+#: includes/listas/class-lista-plugins.php:192
+msgid "Não encontrado ou fechado"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:25
+msgid "Sem edição"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:26
+msgid "Mais de uma edição"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:27
+#: includes/perfis/cemaden/class-lista-instituicoes.php:45
+#: includes/perfis/cemaden/class-modulo-rede.php:146
+msgid "Sem local"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:28
+msgid "Município não reconhecido"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:29
+msgid "Diz ser da Rede, mas a instituição não foi encontrada"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:30
+msgid "Possível duplicata"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:31
+msgid "Atividade da rede (não é campanha)"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:42
+msgid "Qualidade dos dados"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:47
+msgid "Registros com informação faltando ou ambígua. O painel não altera nada: use o link para corrigir o registro na origem; o índice é atualizado um minuto depois."
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:74
+#: includes/listas/class-lista-qualidade.php:106
+msgid "Problema"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:86
+msgid "Título ou instituição"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:114
+msgid "(sem edição)"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:122
+msgid "Buscar título ou município"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:139
+msgid "Campanha"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:140
+msgid "Interesse"
+msgstr ""
+
+#: includes/listas/class-lista-qualidade.php:141
+msgid "Atividade da rede"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:34
+msgid "Tabelas do banco"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:39
+msgid "Tamanho de cada tabela e o plugin que provavelmente a criou (pelo prefixo do nome). O número de linhas é uma estimativa do próprio banco."
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:46
+msgid "Tabela"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:50
+msgid "Origem provável"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:54
+msgid "Linhas (aprox.)"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:58
+msgid "Total (MB)"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:62
+msgid "Dados (MB)"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:66
+msgid "Índices (MB)"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:70
+msgid "Espaço livre (MB)"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:75
+msgid "Motor"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:79
+msgid "Colação"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:83
+msgid "Última alteração"
+msgstr ""
+
+#: includes/listas/class-lista-tabelas.php:103
+msgid "Origem"
+msgstr ""
+
+#: includes/listas/class-lista-temas.php:25
+msgid "Temas"
+msgstr ""
+
+#: includes/listas/class-lista-temas.php:32
+msgid "Tema"
+msgstr ""
+
+#: includes/listas/class-lista-temas.php:36
+msgid "Pasta"
+msgstr ""
+
+#: includes/listas/class-lista-temas.php:40
+#: includes/modulos/class-plugins-tema.php:100
+msgid "Uso"
+msgstr ""
+
+#: includes/listas/class-lista-temas.php:70
+msgid "Tema pai do ativo"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:41
+msgid "Termos das taxonomias"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:46
+msgid "Categorias, tags e taxonomias próprias. Termos sem uso são candidatos à limpeza (o painel não apaga nada)."
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:53
+#: includes/listas/class-lista-termos.php:86
+msgid "Taxonomia"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:57
+msgid "Termo"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:61
+msgid "Slug"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:66
+msgid "Usos"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:70
+#: includes/listas/class-lista-termos.php:91
+msgid "Sem uso"
+msgstr ""
+
+#: includes/listas/class-lista-termos.php:99
+msgid "Buscar termo"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:28
+#: includes/modulos/class-acessos.php:244
+#: includes/modulos/class-usuarios.php:33
+#: includes/modulos/class-usuarios.php:116
+#: includes/modulos/class-visao-geral.php:55
+msgid "Usuários"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:33
+msgid "Nome, login, e-mail, telefone e CPF não aparecem na tela: só saem na exportação, se forem marcados. Usuários com mais de uma instituição mostram todas, separadas por \" | \"."
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:59
+#: includes/listas/class-lista-usuarios.php:115
+#: includes/modulos/class-usuarios.php:210
+msgid "Papel"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:61
+#: includes/modulos/class-usuarios.php:365
+#: includes/perfis/cemaden/class-lista-instituicoes.php:43
+msgid "Cadastro"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:69
+msgid "Cargo (grupo)"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:70
+msgid "Cargo (como digitado)"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:72
+#: includes/perfis/cemaden/class-modulo-rede.php:30
+msgid "Instituições"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:76
+msgid "Tipo de instituição"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:80
+#: includes/modulos/class-usuarios.php:364
+msgid "Login"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:126
+#: includes/modulos/class-usuarios.php:207
+msgid "Cargo"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:140
+msgid "(sem instituição com local)"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:143
+msgid "Cadastro de"
+msgstr ""
+
+#: includes/listas/class-lista-usuarios.php:153
+msgid "Buscar cargo, instituição ou município"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:32
+msgid "Acessos ao site"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:37
+msgid "Acessos"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:42
+msgid "Visitas (Google Analytics 4) e presença nas buscas do Google (Search Console), com histórico guardado no próprio site."
+msgstr ""
+
+#. translators: %s: variação percentual com sinal.
+#: includes/modulos/class-acessos.php:98
+#, php-format
+msgid "%s%% sobre os 30 dias anteriores"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:158
+msgid "Visitas (Google Analytics 4)"
+msgstr ""
+
+#. translators: 1: data inicial, 2: data final.
+#: includes/modulos/class-acessos.php:162
+#, php-format
+msgid "Últimos 30 dias com dados: %1$s a %2$s. O GA4 só conta quem aceitou os cookies de estatística no aviso de privacidade; os números ficam abaixo das visitas reais."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:173
+#: includes/modulos/class-acessos.php:225
+msgid "Sessões"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:178
+msgid "Visualizações de página"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:183
+msgid "Sessões engajadas"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:185
+msgid "mais de 10 s, 2 páginas ou uma conversão"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:188
+msgid "Usuários no mês"
+msgstr ""
+
+#. translators: %s: mês.
+#: includes/modulos/class-acessos.php:191
+#, php-format
+msgid "em %s, sem repetir quem voltou"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:212
+#: includes/modulos/class-acessos.php:215
+msgid "Sessões por dia"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:212
+msgid "Últimos 90 dias com dados."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:231
+#: includes/modulos/class-acessos.php:234
+msgid "Usuários por mês"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:252
+msgid "Busca orgânica"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:253
+msgid "Direto"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:254
+msgid "Outros sites"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:255
+msgid "Redes sociais"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:257
+msgid "Busca paga"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:258
+msgid "Não atribuído"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:262
+#: includes/modulos/class-acessos.php:382
+#: includes/modulos/class-downloads.php:243
+msgid "Computador"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:263
+#: includes/modulos/class-acessos.php:383
+#: includes/modulos/class-downloads.php:244
+msgid "Celular"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:264
+#: includes/modulos/class-acessos.php:384
+#: includes/modulos/class-downloads.php:245
+msgid "Tablet"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:267
+msgid "De onde vêm (canal)"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:268
+msgid "Sites e buscadores de origem"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:269
+msgid "Dispositivo"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:270
+msgid "Estados"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:271
+msgid "Cidades"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:272
+msgid "Países"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:275
+msgid "Sessões nos últimos 30 dias."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:302
+msgid "Buscas no Google (Search Console)"
+msgstr ""
+
+#. translators: 1: data inicial, 2: data final.
+#: includes/modulos/class-acessos.php:306
+#, php-format
+msgid "Últimos 30 dias com dados: %1$s a %2$s. O Search Console chega com dois ou três dias de atraso e omite consultas raras, por privacidade."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:325
+msgid "CTR"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:327
+msgid "cliques ÷ impressões"
+msgstr ""
+
+#. translators: %s: posição anterior.
+#: includes/modulos/class-acessos.php:333
+#, php-format
+msgid "antes: %s (menor é melhor)"
+msgstr ""
+
+#. translators: %s: posição anterior.
+#: includes/modulos/class-acessos.php:333
+msgid "menor é melhor"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:355
+msgid "Consultas com mais cliques"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:355
+#: includes/modulos/class-acessos.php:373
+#: includes/modulos/class-acessos.php:376
+msgid "Últimos 30 dias."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:358
+msgid "Oportunidades"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:358
+msgid "Últimos 90 dias: consultas que mostram o site muitas vezes, entre a 4ª e a 20ª posição, mas quase não recebem cliques. Melhorar o título e a descrição dessas páginas costuma dar resultado."
+msgstr ""
+
+#. translators: 1: impressões, 2: posição.
+#: includes/modulos/class-acessos.php:366
+#, php-format
+msgid "%1$s impr. · pos. %2$s"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:373
+msgid "Páginas com mais cliques"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:376
+msgid "Cliques por dispositivo"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:424
+msgid "Conexão com o Google"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:424
+msgid "O painel usa uma conta de serviço do Google Cloud, só com permissão de leitura. A chave fica num arquivo fora da pasta pública do site; o caminho e os ids ficam no wp-config.php. Nada disso vai para o banco."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:436
+msgid "Última coleta"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:443
+msgid "Histórico"
+msgstr ""
+
+#. translators: %s: mês.
+#: includes/modulos/class-acessos.php:445
+msgid "carregado (14 meses do GA4, 16 do Search Console)"
+msgstr ""
+
+#. translators: %s: mês.
+#: includes/modulos/class-acessos.php:445
+#, php-format
+msgid "carregando; próximo mês: %s"
+msgstr ""
+
+#. translators: %s: mês.
+#: includes/modulos/class-acessos.php:445
+msgid "ainda não carregado"
+msgstr ""
+
+#. translators: 1: fonte, 2: data e hora.
+#: includes/modulos/class-acessos.php:453
+#, php-format
+msgid "Teste %1$s (%2$s)"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:461
+msgid "Erro na coleta"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:469
+msgid "Testar conexão"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:470
+msgid "Coletar agora"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:472
+msgid "Como configurar"
+msgstr ""
+
+#: includes/modulos/class-acessos.php:474
+msgid "No Google Cloud Console, crie (ou escolha) um projeto e ative a \"Google Analytics Data API\" e a \"Google Search Console API\"."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:475
+msgid "Em IAM › Contas de serviço, crie uma conta de serviço sem papéis no projeto e gere uma chave do tipo JSON."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:476
+msgid "No Google Analytics, em Administrador › Gerenciamento de acesso à propriedade, adicione o e-mail da conta de serviço com o papel Leitor."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:477
+msgid "No Search Console, em Configurações › Usuários e permissões, adicione o mesmo e-mail com permissão Restrita."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:478
+msgid "Envie o arquivo JSON para uma pasta do servidor FORA da pasta pública do site (por exemplo, a pasta acima de htdocs), com permissão de leitura só para o usuário do PHP."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:479
+msgid "No wp-config.php, antes de \"That's all, stop editing\", acrescente as três constantes abaixo, com os seus valores."
+msgstr ""
+
+#: includes/modulos/class-acessos.php:485
+msgid "Depois disso, esta página mostra o diagnóstico; a primeira coleta busca o histórico em segundo plano."
+msgstr ""
+
+#: includes/modulos/class-ambiente.php:32
+msgid "Ambiente e saúde"
+msgstr ""
+
+#: includes/modulos/class-ambiente.php:37
+msgid "Ambiente"
+msgstr ""
+
+#: includes/modulos/class-ambiente.php:42
+msgid "Versões, limites do servidor, banco de dados, armazenamento e tarefas agendadas."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:33
+msgid "Buscas e páginas não encontradas"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:38
+msgid "Buscas e 404"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:43
+msgid "O que as pessoas procuram no site e não encontram, e os endereços quebrados mais acessados. São contagens diárias, sem IP; robôs ficam fora."
+msgstr ""
+
+#. translators: %s: dias.
+#: includes/modulos/class-buscas.php:80
+#, php-format
+msgid "Buscas em %s dias"
+msgstr ""
+
+#. translators: %s: data.
+#: includes/modulos/class-buscas.php:83
+#, php-format
+msgid "registro desde %s"
+msgstr ""
+
+#. translators: %s: data.
+#: includes/modulos/class-buscas.php:83
+msgid "nenhuma busca registrada ainda"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:86
+#: includes/modulos/class-buscas.php:139
+msgid "Sem resultado"
+msgstr ""
+
+#. translators: %s: porcentagem.
+#: includes/modulos/class-buscas.php:89
+#, php-format
+msgid "%s%% das buscas"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:93
+msgid "Páginas não encontradas (404)"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:97
+msgid "404 de robôs"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:99
+msgid "contados à parte, sem endereço"
+msgstr ""
+
+#. translators: 1: dias guardados.
+#: includes/modulos/class-buscas.php:107
+#, php-format
+msgid "Com o cache de página do servidor, uma busca ou um 404 repetidos podem ser servidos do cache sem passar pelo WordPress: os números são um piso. Termos com e-mail ou números longos (CPF, telefone) são trocados por um marcador. Os registros são apagados depois de %1$s dias."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:127
+msgid "Por mês"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:130
+msgid "Buscas e 404 por mês"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:135
+msgid "Buscas"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:143
+msgid "404"
+msgstr ""
+
+#. translators: %s: dias.
+#: includes/modulos/class-buscas.php:152
+#, php-format
+msgid "Termos mais buscados (%s dias)"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:155
+msgid "Buscas sem resultado"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:155
+msgid "Pauta de conteúdo: o que as pessoas esperavam encontrar e o site não tem (ou tem com outro nome)."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:158
+msgid "Endereços não encontrados mais acessados"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:158
+msgid "Candidatos a redirecionamento (no plugin Redirection, se estiver ativo)."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:161
+#: includes/modulos/class-buscas.php:268
+msgid "Abrir o Redirection"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:164
+msgid "De onde vêm os 404"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:164
+msgid "Só o domínio da página anterior. \"Link do próprio site\" indica link quebrado no conteúdo."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:232
+msgid "Redirecionamentos"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:234
+msgid "Redirecionamentos simples do plugin Redirection (sem expressão regular)."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:238
+msgid "Ativos"
+msgstr ""
+
+#. translators: %s: quantidade de desativados.
+#: includes/modulos/class-buscas.php:240
+#, php-format
+msgid "(%s desativados)"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:244
+msgid "Nunca usados"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:247
+msgid "Ninguém chegou pelo endereço antigo. Não é problema, mas podem ser revistos."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:250
+msgid "Sem uso há mais de um ano"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:255
+msgid "Em cadeia"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:258
+msgid "O destino é outro endereço redirecionado: o visitante passa por dois saltos. Aponte direto para o destino final."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:261
+msgid "Destino não encontrado"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:264
+msgid "O destino é um endereço do próprio site que não corresponde a nenhum conteúdo, termo ou arquivo. Confira antes de mudar: alguns endereços são gerados por plugins."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:277
+msgid "Mais usados"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:277
+msgid "Acessos desde que o redirecionamento foi criado (contagem do Redirection)."
+msgstr ""
+
+#: includes/modulos/class-buscas.php:302
+msgid "Redirecionamentos em cadeia"
+msgstr ""
+
+#: includes/modulos/class-buscas.php:307
+msgid "Destinos não encontrados"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:46
+msgid "Alcance e perfil das campanhas de cada edição, do interesse ao envio, e o que precisa ser corrigido nos cadastros."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:117
+msgid "Campanhas por região"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:118
+msgid "Por tipo de proponente"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:123
+msgid "Premiações"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:123
+msgid "Campanhas com cada premiação. Uma campanha pode ter mais de uma."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:124
+msgid "Eixos temáticos mais citados"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:124
+msgid "Os dez eixos mais escolhidos. Uma campanha pode citar vários."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:150
+msgid "Edição:"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:156
+msgid "Todas"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:184
+#: includes/modulos/class-campanhas.php:215
+msgid "em todas as edições"
+msgstr ""
+
+#. translators: %s: edição.
+#: includes/modulos/class-campanhas.php:184
+#, php-format
+msgid "na edição %s"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:187
+#: includes/modulos/class-campanhas.php:250
+#: includes/perfis/cemaden/class-modulo-rede.php:125
+msgid "Municípios"
+msgstr ""
+
+#. translators: %s: quantidade de UFs.
+#: includes/modulos/class-campanhas.php:190
+#: includes/perfis/cemaden/class-modulo-rede.php:128
+#, php-format
+msgid "em %s UFs"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:196
+msgid "cadastradas na Rede"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:199
+msgid "Premiadas ou destacadas"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:205
+#: includes/modulos/class-campanhas.php:418
+msgid "Manifestaram interesse"
+msgstr ""
+
+#. translators: %s: percentual.
+#: includes/modulos/class-campanhas.php:208
+#, php-format
+msgid "%s enviaram campanha"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:213
+msgid "Registros a revisar"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:233
+msgid "Comparação entre edições"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:233
+msgid "Não houve campanha em 2021 e 2022. Municípios contam só os locais reconhecidos."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:236
+msgid "Campanhas e municípios por edição"
+msgstr ""
+
+#. translators: %s: edição.
+#: includes/modulos/class-campanhas.php:282
+#, php-format
+msgid "Envios ao longo da edição %s"
+msgstr ""
+
+#. translators: %s: edição.
+#: includes/modulos/class-campanhas.php:282
+msgid "Campanhas acumuladas por semana, pela data de envio. Nas edições antigas a data é a de publicação no portal."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:293
+msgid "Campanhas acumuladas por semana"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:298
+msgid "Acumulado"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:316
+msgid "Onde estão as campanhas"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:316
+msgid "Cor da UF pela quantidade de campanhas; cada ponto é um município. Passe o mouse para ver os números."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:328
+msgid "Mapa do Brasil com a quantidade de campanhas por UF e por município"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:408
+msgid "Do interesse ao envio"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:408
+msgid "Pessoas (e-mails distintos) que manifestaram interesse, quantas têm cadastro no portal e quantas enviaram campanha na mesma edição."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:410
+msgid "Nenhuma manifestação de interesse nesta edição."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:422
+msgid "Têm cadastro no portal"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:427
+#: includes/modulos/class-usuarios.php:330
+msgid "Enviaram campanha"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:452
+msgid "Município reconhecido"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:453
+msgid "Instituição da Rede identificada"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:456
+msgid "Tipo de atividade ou categoria"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:457
+msgid "Com imagens"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:458
+msgid "Com vídeo"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:469
+msgid "Preenchimento das informações"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:469
+msgid "Percentual das campanhas com cada informação. Ajuda a comparar edições com formulários diferentes."
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:484
+msgid "Fontes dos dados"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:484
+msgid "O painel lê os dados destas fontes e monta um índice próprio, sem alterar nada nelas. O índice é refeito uma vez por dia e um minuto depois que um registro é salvo."
+msgstr ""
+
+#. translators: %s: quantidade de registros.
+#: includes/modulos/class-campanhas.php:490
+#, php-format
+msgid "%s registros"
+msgstr ""
+
+#: includes/modulos/class-campanhas.php:496
+msgid "Refazer o índice agora"
+msgstr ""
+
+#. translators: %s: data e hora.
+#: includes/modulos/class-campanhas.php:500
+#, php-format
+msgid "Índice atualizado em %s."
+msgstr ""
+
+#: includes/modulos/class-composto.php:97
+msgid "Seções desta página"
+msgstr ""
+
+#. translators: %s: link para a lista de conteúdos.
+#: includes/modulos/class-conteudo.php:32
+#: includes/perfis/cemaden/class-modulo-acervo.php:290
+msgid "Conteúdo"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:37
+msgid "O que está publicado e por quem, o que está parado ou desatualizado, o que falta (imagem, resumo, categoria), o que é mais visto e os comentários."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:138
+msgid "Publicados"
+msgstr ""
+
+#. translators: %s: quantidade de tipos.
+#: includes/modulos/class-conteudo.php:141
+#, php-format
+msgid "em %s tipos públicos"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:144
+msgid "Rascunhos"
+msgstr ""
+
+#. translators: 1: quantidade de rascunhos parados, 2: dias.
+#: includes/modulos/class-conteudo.php:147
+#, php-format
+msgid "%1$s parados há mais de %2$s dias"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:151
+msgid "Sem imagem destacada"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:153
+msgid "publicados, nos tipos que aceitam imagem"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:156
+msgid "Revisões guardadas"
+msgstr ""
+
+#. translators: %s: limite configurado.
+#: includes/modulos/class-conteudo.php:159
+#, php-format
+msgid "limite por conteúdo: %s"
+msgstr ""
+
+#. translators: %s: limite configurado.
+#: includes/modulos/class-conteudo.php:159
+msgid "sem limite configurado"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:162
+msgid "Termos sem uso"
+msgstr ""
+
+#. translators: %s: total de termos.
+#: includes/modulos/class-conteudo.php:165
+#, php-format
+msgid "de %s termos"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:172
+msgid "Publicados por tipo"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:175
+msgid "Quem mais publicou"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:175
+msgid "Autores com mais conteúdos publicados nos últimos 12 meses, sem os tipos preenchidos por participantes (cadastros e inscrições)."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:180
+msgid "(autor removido)"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:194
+msgid "Todos os conteúdos e termos"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:217
+msgid "Os contadores são gravados por plugins do site a cada visita. Com cache de página, eles deixam de contar parte das visitas."
+msgstr ""
+
+#. translators: 1: nome do contador, 2: soma.
+#: includes/modulos/class-conteudo.php:234
+#, php-format
+msgid "Mais vistos: %1$s (total %2$s)"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:315
+#: includes/modulos/class-visao-geral.php:123
+msgid "Publicações"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:351
+#: includes/modulos/class-formularios.php:202
+msgid "Outros"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:360
+#: includes/modulos/class-conteudo.php:362
+msgid "Publicações por mês e tipo"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:360
+msgid "Últimos 12 meses, sem os tipos preenchidos por participantes."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:364
+msgid "Nada publicado nos últimos 12 meses."
+msgstr ""
+
+#. translators: %s: quantidade de conteúdos.
+#: includes/modulos/class-conteudo.php:382
+#, php-format
+msgid "%s conteúdo"
+msgid_plural "%s conteúdos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/modulos/class-conteudo.php:391
+msgid "Do rascunho à publicação (dias)"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:391
+msgid "Mediana de dias entre o primeiro salvamento e a publicação, nos conteúdos publicados nos últimos 12 meses que têm histórico de revisões. Conteúdos importados ou publicados de primeira não entram."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:395
+msgid "Sem histórico de revisões suficiente."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:399
+msgid "Merecem revisão"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:399
+msgid "Conteúdos publicados, sem os tipos preenchidos por participantes."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:402
+msgid "Sem atualização há mais de um ano"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:405
+msgid "Vale conferir se informações, links e datas ainda estão certos. Na lista abaixo, ordene por \"Modificado\"."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:408
+msgid "Posts e páginas quase vazios (menos de 300 caracteres de texto)"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:411
+msgid "Páginas montadas no Elementor ficam de fora, porque o texto delas não fica no conteúdo do post."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:416
+msgid "Posts sem resumo"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:419
+msgid "Sem resumo, listagens e buscadores usam o começo do texto."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:422
+msgid "Posts só na categoria padrão"
+msgstr ""
+
+#. translators: %s: nome da categoria padrão.
+#: includes/modulos/class-conteudo.php:426
+#, php-format
+msgid "Categoria padrão: %s."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:432
+msgid "Posts e páginas mais curtos"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:432
+msgid "Caracteres de texto, sem marcação. Outros tipos (Midiateca, por exemplo) guardam o conteúdo em campos próprios e não entram. O título abre a página."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:447
+msgid "Nenhum conteúdo quase vazio."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:476
+msgid "Aprovados"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:481
+msgid "Aguardando moderação"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:491
+msgid "Na lixeira"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:497
+msgid "Abrir a moderação"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:500
+#: includes/modulos/class-conteudo.php:503
+msgid "Comentários por mês"
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:500
+msgid "Recebidos nos últimos 12 meses (aprovados e pendentes)."
+msgstr ""
+
+#: includes/modulos/class-conteudo.php:520
+msgid "Mais comentados"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:31
+#: includes/modulos/class-visao-geral.php:91
+msgid "Downloads"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:36
+msgid "Materiais baixados pelo Download Monitor e PDFs lidos no site. Os números excluem robôs; o IP dos visitantes nunca é mostrado."
+msgstr ""
+
+#: includes/modulos/class-downloads.php:90
+msgid "IP dos downloads com mais de 12 meses"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:91
+msgid "O Download Monitor guarda o IP completo de cada download, sem prazo. O painel nunca mostra esses IPs. Encurtar troca o último número do IPv4 por zero (e, no IPv6, guarda só o início), o que mantém a região aproximada e deixa de identificar a pessoa. A ação altera a tabela do Download Monitor e não pode ser desfeita; os downloads dos últimos 12 meses não mudam."
+msgstr ""
+
+#: includes/modulos/class-downloads.php:96
+msgid "Registros com IP completo e mais de 12 meses"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:105
+msgid "Último encurtamento"
+msgstr ""
+
+#. translators: 1: data, 2: pessoa, 3: quantidade.
+#: includes/modulos/class-downloads.php:107
+#, php-format
+msgid "%1$s, por %2$s: %3$s registros"
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-downloads.php:114
+#, php-format
+msgid "Encurtar o IP de %s registros de download com mais de 12 meses? Isso altera a tabela do Download Monitor e não pode ser desfeito. Recomenda-se ter um backup recente do banco."
+msgstr ""
+
+#: includes/modulos/class-downloads.php:115
+msgid "Encurtar os IPs antigos"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:142
+msgid "Downloads registrados"
+msgstr ""
+
+#. translators: %s: data.
+#: includes/modulos/class-downloads.php:145
+#, php-format
+msgid "sem robôs, desde %s"
+msgstr ""
+
+#. translators: %s: visitantes distintos.
+#: includes/modulos/class-downloads.php:155
+#, php-format
+msgid "de %s visitantes distintos"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:158
+#: includes/modulos/class-downloads.php:204
+msgid "Robôs"
+msgstr ""
+
+#. translators: %s: porcentagem.
+#: includes/modulos/class-downloads.php:161
+#, php-format
+msgid "%s%% do registro, fora das contas"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:167
+msgid "o resto é anônimo"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:192
+#: includes/modulos/class-downloads.php:195
+msgid "Downloads por mês"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:192
+msgid "Últimos 24 meses. Robôs aparecem à parte e ficam fora das outras contas."
+msgstr ""
+
+#: includes/modulos/class-downloads.php:200
+msgid "Pessoas"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:210
+msgid "Mais baixados"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:210
+msgid "Últimos 12 meses, sem robôs."
+msgstr ""
+
+#. translators: %d: id do material removido.
+#: includes/modulos/class-downloads.php:216
+#, php-format
+msgid "Material removido (#%d)"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:246
+msgid "Desconhecido"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:250
+msgid "Conteúdos incorporados mais lidos"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:250
+msgid "Registro do EmbedPress: \"leituras\" são aberturas do visualizador; entre parênteses, quantas vezes ele apareceu na tela."
+msgstr ""
+
+#: includes/modulos/class-downloads.php:264
+msgid "Dispositivo de quem lê"
+msgstr ""
+
+#: includes/modulos/class-downloads.php:264
+msgid "Sessões registradas pelo EmbedPress."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:30
+#: includes/modulos/class-formularios.php:104
+msgid "Formulários"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:35
+msgid "Mensagens recebidas pelos formulários do site, formulários que pararam de receber e e-mails que não foram enviados."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:75
+msgid "Mensagens"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:77
+#: includes/modulos/class-visao-geral.php:74
+#: includes/modulos/class-visao-geral.php:80
+msgid "nos últimos 30 dias"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:80
+msgid "Mensagens em 12 meses"
+msgstr ""
+
+#. translators: %s: quantidade de spam.
+#: includes/modulos/class-formularios.php:83
+#, php-format
+msgid "%s marcadas como spam"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:86
+msgid "Formulários parados"
+msgstr ""
+
+#. translators: 1: dias, 2: total de formulários.
+#: includes/modulos/class-formularios.php:89
+#, php-format
+msgid "sem mensagem há %1$s dias, de %2$s formulários"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:93
+msgid "E-mails que falharam"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:95
+msgid "avisos de mensagem (12 meses) e erros do WP Mail SMTP (30 dias)"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:95
+msgid "avisos de mensagem, 12 meses"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:104
+msgid "Total de mensagens guardadas e a data da última. \"Atenção\" quando o formulário não recebe nada há mais de 90 dias: pode ter saído do ar, quebrado ou ficado sem uso."
+msgstr ""
+
+#. translators: 1: total de mensagens, 2: data da última.
+#: includes/modulos/class-formularios.php:111
+#, php-format
+msgid "%1$s mensagens, última em %2$s"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:112
+msgid "nenhuma mensagem guardada"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:114
+msgid "Sem o Flamingo guardando as mensagens, o painel não vê o que chegou por e-mail."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:120
+msgid "Nenhum formulário publicado."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:126
+msgid "Últimos erros de envio (WP Mail SMTP)"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:126
+msgid "Quando o site não consegue enviar um e-mail (aviso de formulário, cadastro, senha), o WP Mail SMTP registra o erro aqui."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:141
+msgid "Nenhum erro de envio registrado."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:143
+msgid "Abrir os eventos do WP Mail SMTP"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:212
+#: includes/modulos/class-formularios.php:214
+msgid "Mensagens por mês"
+msgstr ""
+
+#: includes/modulos/class-formularios.php:212
+msgid "Últimos 12 meses, por formulário. Inclui spam."
+msgstr ""
+
+#: includes/modulos/class-formularios.php:216
+msgid "Nenhuma mensagem nos últimos 12 meses."
+msgstr ""
+
+#: includes/modulos/class-midia.php:30
+msgid "Mídia"
+msgstr ""
+
+#: includes/modulos/class-midia.php:35
+msgid "Quanto espaço a biblioteca ocupa, com o quê, desde quando, e os arquivos que merecem revisão."
+msgstr ""
+
+#: includes/modulos/class-midia.php:60
+msgid "O índice da biblioteca de mídia está sendo montado em segundo plano. Os números abaixo ficam completos quando a primeira varredura terminar; recarregue a página em alguns minutos ou use \"Varrer agora\"."
+msgstr ""
+
+#: includes/modulos/class-midia.php:71
+#: includes/modulos/class-midia.php:162
+#: includes/modulos/class-seguranca.php:358
+msgid "Arquivos"
+msgstr ""
+
+#: includes/modulos/class-midia.php:73
+msgid "com as miniaturas"
+msgstr ""
+
+#: includes/modulos/class-midia.php:76
+msgid "Não anexados"
+msgstr ""
+
+#: includes/modulos/class-midia.php:81
+msgid "Maiores que 2 MB"
+msgstr ""
+
+#: includes/modulos/class-midia.php:83
+msgid "candidatos a compressão"
+msgstr ""
+
+#: includes/modulos/class-midia.php:86
+msgid "Faltando no disco"
+msgstr ""
+
+#: includes/modulos/class-midia.php:91
+msgid "Imagens sem texto alternativo"
+msgstr ""
+
+#: includes/modulos/class-midia.php:93
+msgid "acessibilidade"
+msgstr ""
+
+#: includes/modulos/class-midia.php:103
+msgid "Espaço por tipo"
+msgstr ""
+
+#: includes/modulos/class-midia.php:125
+msgid "Varredura"
+msgstr ""
+
+#: includes/modulos/class-midia.php:125
+msgid "O índice da mídia é refeito uma vez por dia; anexos novos, editados ou apagados entram na hora. A varredura só lê os arquivos, nunca altera nem apaga."
+msgstr ""
+
+#: includes/modulos/class-midia.php:126
+msgid "Varrer agora"
+msgstr ""
+
+#. translators: %s: data e hora.
+#: includes/modulos/class-midia.php:129
+#, php-format
+msgid "Última varredura completa: %s."
+msgstr ""
+
+#: includes/modulos/class-midia.php:154
+#: includes/modulos/class-midia.php:157
+msgid "Envios por mês"
+msgstr ""
+
+#: includes/modulos/class-midia.php:154
+msgid "Arquivos enviados nos últimos 24 meses e o espaço que ocupam (MB, com miniaturas)."
+msgstr ""
+
+#: includes/modulos/class-midia.php:166
+msgid "MB"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:31
+msgid "Plugins e tema"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:36
+msgid "O que está instalado, o que está ativo, o que tem atualização e o que parou de ser mantido."
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:59
+msgid "Plugins instalados"
+msgstr ""
+
+#. translators: %s: quantidade de plugins ativos.
+#: includes/modulos/class-plugins-tema.php:62
+#, php-format
+msgid "%s ativos"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:70
+msgid "Parados há mais de 2 anos"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:72
+msgid "sem nova versão no wordpress.org"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:76
+msgid "Tema ativo"
+msgstr ""
+
+#. translators: %s: versão do tema.
+#: includes/modulos/class-plugins-tema.php:79
+#, php-format
+msgid "versão %s"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:85
+msgid "Consultar o wordpress.org agora"
+msgstr ""
+
+#. translators: %s: data e hora.
+#: includes/modulos/class-plugins-tema.php:89
+#, php-format
+msgid "Última consulta: %s. A consulta automática roda uma vez por dia."
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:91
+msgid "O wordpress.org ainda não foi consultado. A consulta automática roda uma vez por dia."
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:99
+msgid "Bibliotecas incluídas no CEdu WP Analytics"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:99
+msgid "Código de terceiros que vem dentro deste painel."
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:100
+msgid "Biblioteca"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:100
+msgid "Licença"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:102
+msgid "gráficos"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:103
+msgid "geração de planilhas XLSX"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:104
+msgid "coordenadas e códigos IBGE dos municípios"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:105
+msgid "dados públicos"
+msgstr ""
+
+#: includes/modulos/class-plugins-tema.php:105
+msgid "contorno dos estados no mapa"
+msgstr ""
+
+#: includes/modulos/class-registro.php:45
+msgid "Mídia e downloads"
+msgstr ""
+
+#: includes/modulos/class-registro.php:46
+msgid "A biblioteca de mídia e o que é baixado do site."
+msgstr ""
+
+#: includes/modulos/class-registro.php:58
+msgid "Buscas e acessos"
+msgstr ""
+
+#: includes/modulos/class-registro.php:59
+msgid "O que se busca no site, as páginas não encontradas e, pelo Google, as visitas e a presença nas buscas."
+msgstr ""
+
+#: includes/modulos/class-registro.php:65
+msgid "Plataforma"
+msgstr ""
+
+#: includes/modulos/class-registro.php:66
+msgid "Plugins, tema, servidor, banco de dados e tarefas agendadas: versões, limites, atualizações e o que parou de ser mantido."
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:29
+msgid "Relatórios e exportações"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:34
+msgid "Relatórios"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:39
+msgid "Relatórios salvos (listas com filtros, ordem e colunas guardados) e o registro de todas as exportações feitas no painel."
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:63
+msgid "Relatório excluído."
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:68
+msgid "Relatórios salvos"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:69
+msgid "Para criar um relatório, abra qualquer lista do painel, aplique os filtros e a ordem, clique em Exportar, escolha as colunas e use \"Salvar como relatório\". O relatório guarda só a definição; os dados são lidos de novo a cada vez. Todos os administradores veem os mesmos relatórios."
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:73
+msgid "Nenhum relatório salvo ainda."
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:79
+msgid "Criado por"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:79
+msgid "Ações"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:90
+msgid "anonimizado"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:93
+msgid "(lista não existe mais)"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:100
+msgid "Abrir"
+msgstr ""
+
+#. translators: %s: nome do relatório.
+#: includes/modulos/class-relatorios.php:107
+#, php-format
+msgid "Excluir o relatório \"%s\"? Os dados não são afetados."
+msgstr ""
+
+#. translators: %s: nome do relatório.
+#: includes/modulos/class-relatorios.php:107
+msgid "Excluir"
+msgstr ""
+
+#: includes/modulos/class-relatorios.php:132
+msgid "sem filtros"
+msgstr ""
+
+#. translators: %d: quantas colunas a mais.
+#: includes/modulos/class-relatorios.php:158
+#, php-format
+msgid "e mais %d"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:35
+msgid "Segurança"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:40
+msgid "Logins, bloqueios e arquivos que merecem conferência. O painel só lê: não bloqueia, não apaga e não corrige nada."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:110
+msgid "Logins em 30 dias"
+msgstr ""
+
+#. translators: %s: falhas.
+#: includes/modulos/class-seguranca.php:113
+#, php-format
+msgid "%s tentativas com falha (registro próprio, sem IP)"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:116
+msgid "Administradores sem 2FA"
+msgstr ""
+
+#. translators: %s: total de administradores.
+#: includes/modulos/class-seguranca.php:119
+#, php-format
+msgid "de %s administradores"
+msgstr ""
+
+#. translators: 1: núcleo, 2: uploads, 3: suspeitos.
+#: includes/modulos/class-seguranca.php:127
+#, php-format
+msgid "núcleo %1$s · uploads %2$s · com funções de webshell %3$s"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:132
+msgid "Tarefas agendadas sem função"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:134
+msgid "sobras de plugins removidos ou algo injetado"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:164
+msgid "A verificação de arquivos não roda há mais de dois dias (ou nunca rodou). Use \"Verificar agora\" ou confira o WP-Cron."
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-seguranca.php:172
+#, php-format
+msgid "%s arquivos do núcleo do WordPress diferem da versão oficial ou não deveriam estar lá."
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-seguranca.php:180
+#, php-format
+msgid "%s arquivos PHP têm funções típicas de webshell. Abra cada um antes de concluir algo."
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-seguranca.php:188
+#, php-format
+msgid "%s arquivos executáveis ou de configuração do servidor na pasta de uploads (além dos index.php vazios)."
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-seguranca.php:196
+#, php-format
+msgid "%s administrador não usa o segundo fator de login."
+msgid_plural "%s administradores não usam o segundo fator de login."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-seguranca.php:204
+#, php-format
+msgid "%s tarefas agendadas apontam para funções que não existem."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:211
+msgid "Nem o Wordfence nem o WP Activity Log estão ativos: o painel mostra só os registros próprios (contagens de login, verificação de arquivos)."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:214
+#: includes/modulos/class-visao-geral.php:101
+msgid "Alertas"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:247
+#: includes/modulos/class-seguranca.php:250
+msgid "Logins por dia"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:247
+msgid "Últimos 60 dias. \"Com sucesso\" e \"com falha\" são contagens próprias do painel, sem IP nem nome de usuário. \"Falhas (Wordfence)\" vem do histórico guardado a partir do registro do Wordfence, que só mantém poucos dias."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:255
+msgid "Com sucesso"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:259
+msgid "Com falha"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:263
+msgid "Falhas (Wordfence)"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:281
+msgid "Força bruta no login"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:282
+msgid "Firewall (WAF)"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:283
+msgid "POST sem navegador"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:284
+msgid "Lista de IPs maliciosos"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:285
+msgid "Bloqueio manual"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:286
+msgid "Excesso de requisições"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:289
+msgid "Wordfence"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:291
+msgid "O Wordfence não está ativo neste ambiente: os números abaixo são o que ficou nas tabelas dele."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:294
+msgid "Nomes de usuário mais tentados"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:294
+msgid "Logins com falha guardados pelo Wordfence (poucos dias). Os marcados existem no site. \"Apelido público\" é o identificador que aparece no endereço da página de autor e na REST /wp/v2/users: os robôs o descobrem ali e tentam como login."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:299
+msgid "(login existe)"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:299
+msgid "(apelido público de um usuário)"
+msgstr ""
+
+#. translators: %s: total.
+#: includes/modulos/class-seguranca.php:308
+#, php-format
+msgid "Bloqueios nos últimos 30 dias (%s)"
+msgstr ""
+
+#. translators: %s: total.
+#: includes/modulos/class-seguranca.php:308
+msgid "Por motivo e por país de origem do IP."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:334
+msgid "Alertas abertos da varredura do Wordfence"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:334
+msgid "Só o tipo e a quantidade; o detalhe fica no próprio Wordfence."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:346
+msgid "Nenhum alerta aberto."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:359
+msgid "Verificação de arquivos"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:359
+msgid "Compara o núcleo do WordPress com as somas oficiais do wordpress.org, procura arquivos executáveis em uploads e lista o PHP alterado nos últimos 30 dias em wp-content. Roda uma vez por dia; só lê."
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:363
+msgid "Última verificação"
+msgstr ""
+
+#. translators: 1: data, 2: segundos.
+#: includes/modulos/class-seguranca.php:365
+#, php-format
+msgid "%1$s (%2$s s)"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:369
+msgid "Núcleo do WordPress"
+msgstr ""
+
+#. translators: %s: arquivos.
+#: includes/modulos/class-seguranca.php:371
+msgid "não verificado"
+msgstr ""
+
+#. translators: %s: arquivos.
+#: includes/modulos/class-seguranca.php:371
+#, php-format
+msgid "íntegro (%s arquivos conferidos)"
+msgstr ""
+
+#. translators: %s: arquivos.
+#: includes/modulos/class-seguranca.php:371
+msgid "com diferenças"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:377
+msgid "Observação"
+msgstr ""
+
+#: includes/modulos/class-seguranca.php:385
+msgid "Verificar agora"
+msgstr ""
+
+#: includes/modulos/class-sobre.php:30
+msgid "Sobre"
+msgstr ""
+
+#. translators: %s: nome do portal.
+#: includes/modulos/class-sobre.php:37
+#, php-format
+msgid "Painel de dados do portal %s para administradores, com download de planilhas de qualquer recorte em XLSX ou CSV."
+msgstr ""
+
+#. translators: %s: nome do portal.
+#: includes/modulos/class-sobre.php:38
+msgid "Autor:"
+msgstr ""
+
+#: includes/modulos/class-sobre.php:41
+msgid "Privacidade e segurança"
+msgstr ""
+
+#: includes/modulos/class-sobre.php:43
+msgid "Todas as telas e rotas exigem a capacidade de administrador (manage_options)."
+msgstr ""
+
+#: includes/modulos/class-sobre.php:44
+msgid "O plugin só lê os dados do portal. Ele não altera conteúdos nem usuários. A única exceção é o encurtamento dos IPs antigos do Download Monitor, que só roda quando um administrador clica e confirma."
+msgstr ""
+
+#: includes/modulos/class-sobre.php:45
+msgid "Cada exportação é registrada (quem, quando, lista, filtros, colunas, linhas). O registro é guardado por cinco anos."
+msgstr ""
+
+#: includes/modulos/class-sobre.php:46
+msgid "Os arquivos exportados não ficam no servidor: as partes temporárias ficam no banco e são apagadas em até duas horas."
+msgstr ""
+
+#: includes/modulos/class-sobre.php:47
+msgid "Nomes e e-mails aparecem nas tabelas, que só administradores veem. CPF, gênero, raça/cor, IP e navegador nunca aparecem na tela. Na exportação, o administrador escolhe as colunas; a opção \"anonimizado\" remove as pessoais e troca identificadores por códigos."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:38
+msgid "Quem se cadastra, de onde, com qual papel e cargo, quem continua entrando e quantos chegam a enviar uma campanha."
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/modulos/class-usuarios.php:119
+#, php-format
+msgid "%s novos em 12 meses"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:122
+msgid "Novos em 30 dias"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:126
+msgid "Com instituição"
+msgstr ""
+
+#. translators: %s: percentual.
+#: includes/modulos/class-usuarios.php:129
+#, php-format
+msgid "%s dos usuários"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:132
+msgid "Entraram em 90 dias"
+msgstr ""
+
+#. translators: %s: data.
+#: includes/modulos/class-usuarios.php:135
+#, php-format
+msgid "registro de login desde %s"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:138
+msgid "Nunca entraram"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:140
+msgid "aproximado: sem sessão registrada"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:143
+#: includes/modulos/class-usuarios.php:362
+msgid "Administradores"
+msgstr ""
+
+#. translators: %s: quantidade com 2FA.
+#: includes/modulos/class-usuarios.php:146
+#, php-format
+msgid "%s com segundo fator"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:155
+msgid "Acesso"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:155
+msgid "Pela data do último login registrado. \"Nunca entrou\" é aproximado: a conta não tem nenhuma sessão guardada."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:180
+msgid "Onde estão os usuários"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:180
+msgid "Pelo local das instituições de que o usuário é autor. Quem tem mais de uma instituição conta em cada uma, então a soma pode passar do total."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:193
+msgid "Mapa do Brasil com a quantidade de usuários por UF e por município"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:197
+#: includes/perfis/cemaden/class-modulo-rede.php:177
+msgid "Por região"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:200
+msgid "Por tipo de instituição"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:207
+msgid "O cargo é digitado livremente no cadastro; o painel agrupa por palavras-chave. O texto original está na lista."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:246
+#: includes/modulos/class-usuarios.php:249
+msgid "Novos cadastros por mês"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:246
+msgid "Últimos 24 meses. Contas criadas antes de 2023 têm a data da migração do sistema antigo."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:254
+msgid "Cadastros"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:326
+msgid "Contas (sem administradores)"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:327
+msgid "Cadastraram instituição"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:328
+msgid "Com instituição publicada"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:329
+msgid "Com login registrado"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:341
+msgid "Do cadastro à campanha"
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:341
+msgid "As etapas não são sequenciais: cada barra conta quem cumpre aquela condição. \"Enviaram campanha\" cruza o autor das ações e o e-mail das inscrições."
+msgstr ""
+
+#. translators: 1: dias, 2: quantidade de usuários.
+#: includes/modulos/class-usuarios.php:348
+#, php-format
+msgid "Tempo entre o cadastro e a primeira campanha: mediana de %1$s dias (%2$s usuários cadastrados desde 2023)."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:362
+msgid "Contas com acesso total ao site. Revise as que não são mais usadas e ative o segundo fator (Wordfence Login Security) em todas."
+msgstr ""
+
+#: includes/modulos/class-usuarios.php:367
+msgid "Segundo fator"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:32
+#: includes/perfis/cemaden/class-lista-eventos.php:63
+msgid "Início"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:37
+msgid "Os números principais do portal e o que precisa de atenção."
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:57
+msgid "contas cadastradas"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:60
+msgid "Conteúdos publicados"
+msgstr ""
+
+#. translators: %s: quantidade de tipos de conteúdo.
+#: includes/modulos/class-visao-geral.php:63
+#, php-format
+msgid "em %s tipo de conteúdo"
+msgid_plural "em %s tipos de conteúdo"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade de anexos.
+#: includes/modulos/class-visao-geral.php:69
+#, php-format
+msgid "%s anexos"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:72
+#: includes/modulos/class-visao-geral.php:138
+msgid "Novos usuários"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:78
+msgid "Publicações recentes"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:84
+msgid "Atualizações pendentes"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:86
+msgid "WordPress, plugins e temas"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:93
+msgid "nos últimos 30 dias, sem robôs"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:105
+msgid "Conteúdo publicado por tipo"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:115
+#: includes/modulos/class-visao-geral.php:118
+msgid "Publicações por mês"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:115
+msgid "Conteúdos publicados nos últimos 12 meses, de todos os tipos públicos."
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:130
+#: includes/modulos/class-visao-geral.php:133
+msgid "Novos usuários por mês"
+msgstr ""
+
+#: includes/modulos/class-visao-geral.php:130
+msgid "Contas criadas nos últimos 12 meses."
+msgstr ""
+
+#. translators: %s: quantidade de plugins.
+#: includes/modulos/class-visao-geral.php:289
+#, php-format
+msgid "%s plugin com atualização pendente."
+msgid_plural "%s plugins com atualização pendente."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade de temas.
+#: includes/modulos/class-visao-geral.php:297
+#, php-format
+msgid "%s tema com atualização pendente."
+msgid_plural "%s temas com atualização pendente."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade de plugins.
+#: includes/modulos/class-visao-geral.php:305
+#, php-format
+msgid "%s plugin sem atualização no wordpress.org há mais de dois anos."
+msgid_plural "%s plugins sem atualização no wordpress.org há mais de dois anos."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade de pedidos.
+#: includes/modulos/class-visao-geral.php:378
+#, php-format
+msgid "%s pedido de dados pessoais (LGPD) aberto há mais de 15 dias."
+msgid_plural "%s pedidos de dados pessoais (LGPD) abertos há mais de 15 dias."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: quantidade de registros, 2: meses.
+#: includes/modulos/class-visao-geral.php:388
+#, php-format
+msgid "%1$s registro de download com mais de %2$s meses ainda guarda o IP completo."
+msgid_plural "%1$s registros de download com mais de %2$s meses ainda guardam o IP completo."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/perfis/cemaden/class-fonte-acao.php:33
+msgid "Ações de campanha (até 2024)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-fonte-flamingo.php:36
+msgid "Manifestações de interesse (Flamingo, 2024)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-fonte-inscricoes.php:30
+msgid "Inscrições de campanha (2025/26)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-fonte-wpforms.php:44
+msgid "Manifestações de interesse (WPForms, 2025/26)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:34
+#: includes/perfis/cemaden/class-modulo-acervo.php:189
+#: includes/perfis/cemaden/class-modulo-acervo.php:224
+msgid "Atividades da Rede"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:39
+msgid "Publicadas e em rascunho. \"Ano\" é o da data de início informada; sem ela, o da publicação. UF e município vêm da instituição ligada."
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:51
+msgid "Atividade"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:59
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:115
+msgid "Ano"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:63
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:120
+msgid "Jornada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:67
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:125
+msgid "Público"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:88
+#: includes/perfis/cemaden/class-lista-instituicoes.php:87
+msgid "Migrada do sistema antigo"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:143
+msgid "Buscar atividade ou instituição"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:169
+#: includes/perfis/cemaden/class-lista-instituicoes.php:120
+#: includes/perfis/cemaden/class-lista-instituicoes.php:200
+#: includes/perfis/cemaden/class-modulo-acervo.php:165
+msgid "Publicada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-atividades-rede.php:172
+msgid "Privada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:27
+#: includes/perfis/cemaden/class-modulo-acervo.php:217
+msgid "Eventos (histórico)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:32
+msgid "Eventos cadastrados no The Events Calendar, que foi removido do site. Os registros continuam no banco."
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:55
+msgid "Evento"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:67
+msgid "Fim"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:71
+msgid "Local"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:75
+msgid "Link do evento"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:86
+msgid "Início de"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-eventos.php:96
+msgid "Buscar evento ou local"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:28
+msgid "Instituições da Rede"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:33
+msgid "Instituições publicadas e em rascunho. \"Origem do local\" diz se a UF e o município vêm do cadastro ou foram deduzidos pela coordenada (instituições migradas do sistema antigo)."
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:44
+msgid "Deduzido pela coordenada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:84
+msgid "Cadastrada em"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:88
+#: includes/perfis/cemaden/class-lista-instituicoes.php:145
+msgid "Aderiu ao app"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:89
+msgid "Tem INEP"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:90
+msgid "Tem CNPJ"
+msgstr ""
+
+#: includes/perfis/cemaden/class-lista-instituicoes.php:91
+#: includes/perfis/cemaden/class-lista-instituicoes.php:150
+msgid "Tem coordenada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:33
+msgid "Acervo pedagógico"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:38
+msgid "Acervo"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:43
+msgid "Atividades da Rede, Jornadas pedagógicas, Midiateca, Notícias, Glossário e os eventos que ficaram no banco."
+msgstr ""
+
+#. translators: 1: rascunhos, 2: sem imagem.
+#: includes/perfis/cemaden/class-modulo-acervo.php:192
+#, php-format
+msgid "%1$s rascunhos; %2$s publicadas sem imagem"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:196
+#: includes/perfis/cemaden/class-modulo-acervo.php:240
+msgid "Jornadas pedagógicas"
+msgstr ""
+
+#. translators: %s: atividades.
+#: includes/perfis/cemaden/class-modulo-acervo.php:199
+#, php-format
+msgid "%s atividades de jornada publicadas"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:203
+#: includes/perfis/cemaden/class-modulo-acervo.php:256
+msgid "Midiateca"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:209
+#: includes/perfis/cemaden/class-modulo-acervo.php:272
+#: includes/perfis/cemaden/class-modulo-acervo.php:396
+msgid "Notícias"
+msgstr ""
+
+#. translators: 1: rascunhos, 2: parados, 3: dias.
+#: includes/perfis/cemaden/class-modulo-acervo.php:212
+#, php-format
+msgid "%1$s rascunhos, %2$s parados há mais de %3$s dias"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:219
+msgid "plugin de eventos removido"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:226
+msgid "Por ano"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:226
+msgid "Publicadas. Ano da data de início; sem ela, o da publicação."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:229
+msgid "Por jornada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:230
+msgid "(sem jornada)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:232
+msgid "Por público"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:235
+msgid "Por UF da instituição"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:236
+msgid "(sem instituição ligada)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:242
+msgid "Atividades por jornada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:242
+msgid "Atividades de jornada publicadas, pela jornada a que pertencem."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:245
+msgid "Atividades por nível"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:248
+msgid "Jornadas mais vistas"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:248
+#: includes/perfis/cemaden/class-modulo-acervo.php:267
+#: includes/perfis/cemaden/class-modulo-acervo.php:281
+#: includes/perfis/cemaden/class-modulo-acervo.php:422
+msgid "Pelo contador de visualizações (subconta desde out/2026)."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:251
+msgid "Atividades de jornada mais vistas"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:258
+msgid "Por formato"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:261
+#: includes/perfis/cemaden/class-modulo-acervo.php:275
+msgid "Por categoria"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:264
+msgid "Por ano de publicação"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:267
+msgid "Mais vistos"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:278
+msgid "Por edição da campanha"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:281
+msgid "Mais vistas"
+msgstr ""
+
+#. translators: %s: link para a lista de conteúdos.
+#: includes/perfis/cemaden/class-modulo-acervo.php:290
+#, php-format
+msgid "Para listar e exportar notícias ou itens da Midiateca com filtros, use a lista de conteúdos na página %s."
+msgstr ""
+
+#. translators: 1: arquivos, 2: tamanho.
+#: includes/perfis/cemaden/class-modulo-acervo.php:363
+#, php-format
+msgid "%1$s arquivos anexados, %2$s"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:388
+msgid "Publicadas por mês"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:388
+msgid "Últimos 24 meses."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:391
+msgid "Notícias por mês"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:415
+msgid "Glossário e eventos"
+msgstr ""
+
+#. translators: %s: quantidade de verbetes publicados.
+#: includes/perfis/cemaden/class-modulo-acervo.php:419
+#, php-format
+msgid "Glossário: verbetes criados por ano (%s publicados)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:422
+msgid "Glossário: verbetes mais vistos"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-acervo.php:430
+msgid "Eventos publicados por ano de início"
+msgstr ""
+
+#. translators: %s: quantidade.
+#: includes/perfis/cemaden/class-modulo-acervo.php:430
+#, php-format
+msgid "%s evento ainda por acontecer."
+msgid_plural "%s eventos ainda por acontecer."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: quantidade.
+#: includes/perfis/cemaden/class-modulo-acervo.php:430
+msgid "Nenhum evento futuro: todos já aconteceram."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:35
+msgid "As instituições cadastradas na Rede: onde estão, de que tipo são, como a Rede cresceu e o que falta nos cadastros."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:119
+msgid "Instituições publicadas"
+msgstr ""
+
+#. translators: %s: quantidade de rascunhos.
+#: includes/perfis/cemaden/class-modulo-rede.php:122
+#, php-format
+msgid "%s em rascunho"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:131
+msgid "Aderiram ao app"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:133
+msgid "Dados à Prova d'Água"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:136
+msgid "Com INEP ou CNPJ"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:138
+msgid "INEP / CNPJ válidos"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:141
+msgid "Local deduzido"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:143
+msgid "migradas, pela coordenada"
+msgstr ""
+
+#. translators: %s: quantidade sem coordenada.
+#: includes/perfis/cemaden/class-modulo-rede.php:149
+#, php-format
+msgid "%s sem coordenada"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:157
+msgid "Onde estão as instituições"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:157
+msgid "Instituições publicadas. Cor da UF pela quantidade; cada ponto é um município."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:170
+msgid "Mapa do Brasil com a quantidade de instituições por UF e por município"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:174
+msgid "Por tipo"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:185
+msgid "As instituições migradas do sistema antigo não têm UF nem município no cadastro: o painel usa a sede municipal mais próxima da coordenada."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:220
+msgid "Crescimento da Rede"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:220
+msgid "Instituições novas por ano e o total acumulado. Para as migradas, vale a data de criação no sistema antigo."
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:223
+msgid "Instituições novas por ano"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:228
+msgid "Novas"
+msgstr ""
+
+#: includes/perfis/cemaden/class-modulo-rede.php:232
+msgid "Total acumulado"
+msgstr ""
+
+#: includes/perfis/cemaden/class-perfil.php:180
+msgid "Visualizações (Essential Addons)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-perfil.php:181
+msgid "Visualizações (post_views_count)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-perfil.php:204
+msgid "Inscrições (campanhas)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-perfil.php:205
+msgid "Ações/Iniciativas (campanhas)"
+msgstr ""
+
+#: includes/perfis/cemaden/class-perfil.php:216
+msgid "Os contadores somam uma visita a cada abertura da página, sem separar robôs. Desde out/2026 o cache de página do servidor faz com que parte das visitas não seja contada: use os números para comparar conteúdos, não como audiência."
+msgstr ""
