@@ -236,10 +236,13 @@
 }
 
 .cwpa-item dt {
+	min-width: 0;
 	color: var(--cwpa-secundario);
+	overflow-wrap: anywhere;
 }
 
 .cwpa-item dd {
+	min-width: 0;
 	margin: 0;
 	overflow-wrap: anywhere;
 }
@@ -321,9 +324,18 @@
 }
 
 .cwpa-barra-rotulo {
+	min-width: 0;
 	overflow: hidden;
 	text-overflow: ellipsis;
 	white-space: nowrap;
+}
+
+.cwpa-barra-subtitulo {
+	display: block;
+	overflow: hidden;
+	color: var(--cwpa-secundario);
+	font-size: 12px;
+	text-overflow: ellipsis;
 }
 
 .cwpa-barra-trilho {

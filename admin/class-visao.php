@@ -170,7 +170,7 @@ final class Visao {
 	/**
 	 * Barras horizontais em HTML (proporções simples, sem Chart.js).
 	 *
-	 * @param array<int,array{rotulo:string,valor:float|int,detalhe?:string,link?:string}> $itens Itens já ordenados (link: abre o item no painel).
+	 * @param array<int,array{rotulo:string,valor:float|int,detalhe?:string,subtitulo?:string,link?:string}> $itens Itens já ordenados (detalhe: substitui o número; subtitulo: segunda linha sob o rótulo; link: abre o item no painel).
 	 * @return void
 	 */
 	public static function barras( array $itens ): void {
@@ -186,6 +186,9 @@ final class Visao {
 			$rotulo = esc_html( $item['rotulo'] );
 			if ( ! empty( $item['link'] ) ) {
 				$rotulo = '<a href="' . esc_url( $item['link'] ) . '" target="_blank" rel="noopener">' . $rotulo . '</a>';
+			}
+			if ( ! empty( $item['subtitulo'] ) ) {
+				$rotulo .= '<span class="cwpa-barra-subtitulo" title="' . esc_attr( $item['subtitulo'] ) . '">' . esc_html( $item['subtitulo'] ) . '</span>';
 			}
 			echo '<span class="cwpa-barra-rotulo" title="' . esc_attr( $item['rotulo'] ) . '">' . $rotulo . '</span>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- montado acima com esc_html e esc_url.
 			echo '<span class="cwpa-barra-trilho" aria-hidden="true"><span class="cwpa-barra-preenchida" style="width:' . esc_attr( (string) $pct ) . '%"></span></span>';

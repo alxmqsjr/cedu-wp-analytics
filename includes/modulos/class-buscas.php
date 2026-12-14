@@ -221,7 +221,7 @@ final class Buscas extends Modulo {
 				static function ( $i ) {
 					return array(
 						'rotulo' => (string) $i['url'],
-						'valor'  => '→ ' . (string) $i['action_data'],
+						'valor'  => '→ ' . self::encurtar( (string) $i['action_data'] ),
 						'estado' => 'aviso',
 					);
 				},
@@ -279,9 +279,9 @@ final class Buscas extends Modulo {
 			array_map(
 				static function ( $i ) {
 					return array(
-						'rotulo'  => (string) $i['url'],
-						'valor'   => (int) $i['last_count'],
-						'detalhe' => '→ ' . (string) $i['action_data'],
+						'rotulo'    => (string) $i['url'],
+						'valor'     => (int) $i['last_count'],
+						'subtitulo' => '→ ' . self::encurtar( (string) $i['action_data'] ),
 					);
 				},
 				array_slice(
@@ -312,7 +312,21 @@ final class Buscas extends Modulo {
 	}
 
 	/**
-	 * Caminho de um destino no próprio site (relativo ao endereço do site), ou null se é de outro site.
+	 * Destino para exibir: os do próprio site viram caminho relativo (sem http://dominio/pasta).
+	 *
+	 * @param string $destino Destino do redirecionamento.
+	 * @return string
+	 */
+	private static function encurtar( string $destino ): string {
+		if ( null === self::caminho_local( $destino ) || ! wp_parse_url( $destino, PHP_URL_HOST ) ) {
+			return $destino;
+		}
+		$consulta = (string) wp_parse_url( $destino, PHP_URL_QUERY );
+		return self::caminho_local( $destino ) . ( '' === $consulta ? '' : '?' . $consulta );
+	}
+
+	/**
+	 * Caminho de um destino do próprio site, relativo ao endereço do site (null se for outro site).
 	 *
 	 * @param string $destino Destino do redirecionamento.
 	 * @return string|null
