@@ -19,8 +19,8 @@ defined( 'ABSPATH' ) || exit;
  * A versão nova é a maior tag vX.Y.Z do repositório. O pacote é o zip que o GitHub gera da tag
  * (github.com/…/archive/refs/tags/vX.Y.Z.zip); a pasta de dentro dele é renomeada para a pasta
  * em que o plugin está instalado, para o WordPress não perder o plugin ativo. As notas da janela
- * "Ver detalhes" vêm do Changelog do readme.txt da tag. A consulta fica guardada por 12 horas
- * (1 hora se o GitHub não responder) e não envia dados do site.
+ * "Ver detalhes" vêm do Changelog do readme.txt da tag. A consulta fica guardada por 1 hora, não
+ * envia dados do site e o resultado aparece na linha do plugin na tela Plugins.
  */
 final class Atualizador {
 
@@ -28,6 +28,13 @@ final class Atualizador {
 	const SLUG        = 'cedu-wp-analytics';
 	const TRANSIENTE  = 'cedu_wpa_atualizacao';
 	const NOTAS       = 'cedu_wpa_atualizacao_notas';
+
+	/**
+	 * Motivo da última consulta ao GitHub que falhou.
+	 *
+	 * @var string
+	 */
+	private static $erro = '';
 
 	/**
 	 * Liga os filtros de atualização.
@@ -38,8 +45,10 @@ final class Atualizador {
 		add_filter( 'update_plugins_github.com', array( self::class, 'verificar' ), 10, 3 );
 		add_filter( 'plugins_api', array( self::class, 'detalhes' ), 10, 3 );
 		add_filter( 'upgrader_source_selection', array( self::class, 'renomear_pasta' ), 10, 4 );
-		// "Verificar novamente" em Painel › Atualizações também refaz a consulta ao GitHub.
-		add_action( 'load-update-core.php', array( self::class, 'forcar' ) );
+		// "Verificar novamente" em Painel › Atualizações também refaz a consulta ao GitHub. Prioridade 1:
+		// o WordPress consulta os plugins neste mesmo gancho, na prioridade 10, e precisa achar o cache já limpo.
+		add_action( 'load-update-core.php', array( self::class, 'forcar' ), 1 );
+		add_filter( 'plugin_row_meta', array( self::class, 'situacao' ), 10, 2 );
 	}
 
 	/**
@@ -140,11 +149,43 @@ final class Atualizador {
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- só apaga o cache; o próprio WordPress trata o pedido.
 		if ( isset( $_GET['force-check'] ) && current_user_can( 'update_plugins' ) ) {
 			delete_site_transient( self::TRANSIENTE );
+			// Sem isto o WordPress ignora um segundo clique dado menos de 1 minuto depois do primeiro.
+			delete_site_transient( 'update_plugins' );
 		}
 	}
 
 	/**
-	 * Maior versão publicada, guardada por 12 horas.
+	 * Na tela Plugins, mostra quando o GitHub foi consultado e o resultado, com um link para consultar de novo.
+	 *
+	 * @param array  $links   Links da linha do plugin.
+	 * @param string $arquivo Arquivo do plugin.
+	 * @return array
+	 */
+	public static function situacao( $links, $arquivo ) {
+		if ( plugin_basename( ARQUIVO ) !== $arquivo || ! current_user_can( 'update_plugins' ) ) {
+			return $links;
+		}
+		$guardada = get_site_transient( self::TRANSIENTE );
+		if ( is_array( $guardada ) && ! empty( $guardada['quando'] ) ) {
+			$quando = wp_date( 'd/m/Y H:i', (int) $guardada['quando'] );
+			if ( ! empty( $guardada['versao']['versao'] ) ) {
+				/* translators: 1: versão, 2: data e hora. */
+				$texto = sprintf( __( 'Última versão no GitHub: %1$s (consultado em %2$s)', 'cedu-wp-analytics' ), $guardada['versao']['versao'], $quando );
+			} else {
+				/* translators: 1: data e hora, 2: motivo. */
+				$texto = sprintf( __( 'Não foi possível consultar o GitHub em %1$s: %2$s', 'cedu-wp-analytics' ), $quando, (string) ( $guardada['erro'] ?? '' ) );
+			}
+			$links[] = esc_html( $texto );
+		}
+		$links[] = '<a href="' . esc_url( self_admin_url( 'update-core.php?force-check=1' ) ) . '">' . esc_html__( 'Procurar atualização agora', 'cedu-wp-analytics' ) . '</a>';
+		return $links;
+	}
+
+	/**
+	 * Maior versão publicada, guardada por 1 hora.
+	 *
+	 * Pergunta à API do GitHub; se ela recusar (o limite é de 60 consultas por hora por endereço IP,
+	 * dividido com outros sites do mesmo servidor), lê o feed de tags, que não tem esse limite.
 	 *
 	 * @return array|null Chaves: versao, tag, pacote, pagina.
 	 */
@@ -154,10 +195,40 @@ final class Atualizador {
 			return $guardada['versao'] ?? null;
 		}
 
-		$resposta = self::pedir( 'https://api.github.com/repos/' . self::REPOSITORIO . '/tags?per_page=100' );
-		$versao   = null === $resposta ? null : self::escolher( json_decode( $resposta, true ) );
-		set_site_transient( self::TRANSIENTE, array( 'versao' => $versao ), $versao ? 12 * HOUR_IN_SECONDS : HOUR_IN_SECONDS );
+		self::$erro = '';
+		$resposta   = self::pedir( 'https://api.github.com/repos/' . self::REPOSITORIO . '/tags?per_page=100' );
+		$versao     = null === $resposta ? null : self::escolher( json_decode( $resposta, true ) );
+		if ( ! $versao ) {
+			$feed   = self::pedir( 'https://github.com/' . self::REPOSITORIO . '/tags.atom' );
+			$versao = null === $feed ? null : self::escolher( self::tags_do_feed( $feed ) );
+		}
+		set_site_transient(
+			self::TRANSIENTE,
+			array(
+				'versao' => $versao,
+				'quando' => time(),
+				'erro'   => $versao ? '' : ( '' !== self::$erro ? self::$erro : __( 'nenhuma tag vX.Y.Z encontrada', 'cedu-wp-analytics' ) ),
+			),
+			HOUR_IN_SECONDS
+		);
 		return $versao;
+	}
+
+	/**
+	 * Nomes das tags do feed Atom do GitHub, no formato da resposta da API.
+	 *
+	 * @param string $feed XML do feed.
+	 * @return array
+	 */
+	public static function tags_do_feed( string $feed ): array {
+		// O título de cada item é o nome da release; a tag é o fim do <id> ("…/Repository/123/v1.2.0").
+		preg_match_all( '#<entry>\s*<id>[^<]*/([^/<]+)</id>#', $feed, $m );
+		return array_map(
+			static function ( $nome ) {
+				return array( 'name' => html_entity_decode( $nome, ENT_QUOTES | ENT_XML1, 'UTF-8' ) );
+			},
+			$m[1]
+		);
 	}
 
 	/**
@@ -287,7 +358,14 @@ final class Atualizador {
 				),
 			)
 		);
-		if ( is_wp_error( $resposta ) || 200 !== (int) wp_remote_retrieve_response_code( $resposta ) ) {
+		if ( is_wp_error( $resposta ) ) {
+			self::$erro = $resposta->get_error_message();
+			return null;
+		}
+		$codigo = (int) wp_remote_retrieve_response_code( $resposta );
+		if ( 200 !== $codigo ) {
+			/* translators: %d: código HTTP. */
+			self::$erro = sprintf( __( 'o GitHub respondeu com o código %d', 'cedu-wp-analytics' ), $codigo );
 			return null;
 		}
 		return (string) wp_remote_retrieve_body( $resposta );
