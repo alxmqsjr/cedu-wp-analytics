@@ -20,6 +20,18 @@ final class Instalador {
 	const EVENTO_DIARIO   = 'cedu_wpa_diario';
 
 	/**
+	 * Tarefas pesadas do dia, cada uma numa execução própria do cron (a mais importante primeiro).
+	 * Juntas passavam de um minuto e meio: um corte por tempo limite deixava as seguintes sem rodar.
+	 */
+	const TAREFAS = array(
+		'cedu_wpa_tarefa_google',
+		'cedu_wpa_tarefa_indice',
+		'cedu_wpa_tarefa_wporg',
+		'cedu_wpa_tarefa_midia',
+		'cedu_wpa_tarefa_integridade',
+	);
+
+	/**
 	 * Nome completo de uma tabela própria.
 	 *
 	 * @param string $nome Nome sem prefixo, por exemplo "exportacoes".
@@ -51,6 +63,22 @@ final class Instalador {
 		wp_clear_scheduled_hook( Campanhas\Indice::EVENTO );
 		wp_clear_scheduled_hook( Fontes\Midia::EVENTO );
 		wp_clear_scheduled_hook( Google\Coleta::EVENTO_CARGA );
+		foreach ( self::TAREFAS as $tarefa ) {
+			wp_clear_scheduled_hook( $tarefa );
+		}
+	}
+
+	/**
+	 * Evento diário: agenda as tarefas pesadas com três minutos entre elas.
+	 *
+	 * @return void
+	 */
+	public static function distribuir(): void {
+		foreach ( self::TAREFAS as $n => $tarefa ) {
+			if ( ! wp_next_scheduled( $tarefa ) ) {
+				wp_schedule_single_event( time() + $n * 3 * MINUTE_IN_SECONDS, $tarefa );
+			}
+		}
 	}
 
 	/**

@@ -87,7 +87,7 @@ final class Fonte_Inscricoes extends Fonte {
 				'status_post'        => $post->post_status,
 				'premiacao'          => implode( ', ', $premios ),
 				'categoria'          => $m( 'categoria' ),
-				'eixos'              => implode( ' | ', Perfil::lista( get_post_meta( $id, 'eixosTematicos', true ) ) ),
+				'eixos'              => Perfil::eixos( get_post_meta( $id, 'eixosTematicos', true ) ),
 				'tipo_proponente'    => Perfil::proponente( $m( 'tipoProponente' ) ),
 				'instituicao_id'     => $inst ? $inst['id'] : null,
 				'instituicao_nome'   => $m( 'nomeInstituicao' ),

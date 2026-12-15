@@ -33,25 +33,26 @@ final class Plugin {
 	public static function iniciar(): void {
 		add_action( 'rest_api_init', array( Rest::class, 'registrar_rotas' ) );
 		add_action( Instalador::EVENTO_LIMPEZA, array( Exportador::class, 'limpar' ) );
-		add_action( Instalador::EVENTO_DIARIO, array( Wporg::class, 'atualizar' ) );
-		add_action( Instalador::EVENTO_DIARIO, array( Indice::class, 'reconstruir' ) );
+		add_action( Instalador::EVENTO_DIARIO, array( Instalador::class, 'distribuir' ) );
+		add_action( 'cedu_wpa_tarefa_wporg', array( Wporg::class, 'atualizar' ) );
+		add_action( 'cedu_wpa_tarefa_indice', array( Indice::class, 'reconstruir' ) );
 		add_action( Indice::EVENTO, array( Indice::class, 'reconstruir' ) );
 		Acessos::registrar();
 		Relatorios::registrar();
 		Dados_Pessoais::registrar();
 		Fontes\Midia::registrar();
 		Registros::registrar();
-		add_action( Instalador::EVENTO_DIARIO, array( Fontes\Integridade::class, 'verificar' ) );
+		add_action( 'cedu_wpa_tarefa_integridade', array( Fontes\Integridade::class, 'verificar' ) );
 		add_action( Instalador::EVENTO_DIARIO, array( Fontes\Wordfence::class, 'guardar_agregados' ) );
 		add_action( Instalador::EVENTO_DIARIO, array( Registros::class, 'podar' ) );
-		add_action( Instalador::EVENTO_DIARIO, array( Google\Coleta::class, 'diaria' ) );
+		add_action( 'cedu_wpa_tarefa_google', array( Google\Coleta::class, 'diaria' ) );
 		add_action( Google\Coleta::EVENTO_CARGA, array( Google\Coleta::class, 'carga' ) );
-		add_action( Instalador::EVENTO_DIARIO, array( Fontes\Midia::class, 'varrer_tudo' ) );
+		add_action( 'cedu_wpa_tarefa_midia', array( Fontes\Midia::class, 'varrer_tudo' ) );
 
 		// Perfil do site: fontes e regras específicas (CPTs, formulários, rótulos de edição).
 		Perfis\Cemaden\Perfil::registrar();
 
-		// Atualização pelo painel, a partir das Releases do GitHub (vale também no cron).
+		// Atualização pelo painel, a partir das tags do repositório no GitHub (vale também no cron).
 		Atualizador::registrar();
 
 		if ( is_admin() ) {

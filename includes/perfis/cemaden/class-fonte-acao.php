@@ -105,7 +105,7 @@ final class Fonte_Acao extends Fonte {
 				'status_post'        => $post->post_status,
 				'premiacao'          => in_array( 'premiado', $categorias, true ) ? 'Premiada' : null,
 				'tipo_atividade'     => implode( ' + ', Perfil::lista( get_post_meta( $id, 'type_jornada_acao', true ) ) ),
-				'eixos'              => implode( ' | ', Perfil::lista( get_post_meta( $id, 'subjects', true ) ) ),
+				'eixos'              => Perfil::eixos( get_post_meta( $id, 'subjects', true ) ),
 				'tipo_proponente'    => $inst ? $inst['tipo'] : null,
 				'instituicao_id'     => $inst ? $inst['id'] : null,
 				'instituicao_nome'   => $inst ? $inst['nome'] : null,

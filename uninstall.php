@@ -12,7 +12,7 @@ defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
 global $wpdb;
 
-foreach ( array( 'cedu_wpa_limpeza', 'cedu_wpa_diario', 'cedu_wpa_reindexar', 'cedu_wpa_varrer_midia', 'cedu_wpa_google_carga' ) as $cedu_wpa_evento ) {
+foreach ( array( 'cedu_wpa_limpeza', 'cedu_wpa_diario', 'cedu_wpa_reindexar', 'cedu_wpa_varrer_midia', 'cedu_wpa_google_carga', 'cedu_wpa_tarefa_google', 'cedu_wpa_tarefa_indice', 'cedu_wpa_tarefa_wporg', 'cedu_wpa_tarefa_midia', 'cedu_wpa_tarefa_integridade' ) as $cedu_wpa_evento ) {
 	wp_clear_scheduled_hook( $cedu_wpa_evento );
 }
 

@@ -124,7 +124,7 @@ final class Fonte_Wpforms extends Fonte {
 				'edicao'           => self::EDICAO,
 				'data_envio'       => $r['data'],
 				'instituicao_nome' => $r['instituicao'],
-				'eixos'            => $r['eixo'],
+				'eixos'            => Perfil::eixos( $r['eixo'] ),
 				'etapa'            => $r['etapa'],
 				'uf'               => $uf,
 				'municipio'        => $local ? $local['nome'] : $r['cidade'],

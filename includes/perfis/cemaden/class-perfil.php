@@ -269,6 +269,35 @@ final class Perfil {
 	}
 
 	/**
+	 * Grafias diferentes do mesmo eixo nos formulários (o de interesse escreveu sem o artigo).
+	 */
+	const EIXOS_IGUAIS = array(
+		'Quando a água invade: inundações, alagamentos e cotidiano do risco' => 'Quando a água invade: inundações, alagamentos e o cotidiano do risco',
+	);
+
+	/**
+	 * Eixos temáticos num formato só ("A | B"): separa por quebra de linha ou "|" e tira o prefixo "Eixo 1.".
+	 *
+	 * Cada formulário grava de um jeito (lista, texto com quebras de linha, "Eixo 1. Nome").
+	 *
+	 * @param mixed $valor Valor da meta ou da resposta.
+	 * @return string
+	 */
+	public static function eixos( $valor ): string {
+		$eixos = array();
+		foreach ( self::lista( $valor ) as $item ) {
+			foreach ( preg_split( '/\s*(?:\R|\|)\s*/u', $item ) as $eixo ) {
+				$eixo = trim( (string) preg_replace( '/^Eixo\s*\d+\s*[.:\x{2013}-]?\s*/iu', '', $eixo ) );
+				$eixo = self::EIXOS_IGUAIS[ $eixo ] ?? $eixo;
+				if ( '' !== $eixo ) {
+					$eixos[ $eixo ] = $eixo;
+				}
+			}
+		}
+		return implode( ' | ', $eixos );
+	}
+
+	/**
 	 * Lê um JSON ou array serializado e devolve uma lista de textos.
 	 *
 	 * @param mixed $valor Valor da meta.

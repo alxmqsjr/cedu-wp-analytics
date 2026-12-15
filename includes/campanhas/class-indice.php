@@ -175,8 +175,11 @@ final class Indice {
 		self::marcar_duplicatas( $linhas );
 
 		$tabela = self::tabela();
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- tabela própria do plugin.
+		// Numa transação: quem abre o painel durante a troca continua vendo o índice anterior, e uma falha no meio não o deixa pela metade.
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- tabela própria do plugin.
+		$wpdb->query( 'START TRANSACTION' );
 		$wpdb->query( $wpdb->prepare( 'DELETE FROM %i', $tabela ) );
+		// phpcs:enable
 
 		$agora = current_time( 'mysql' );
 		foreach ( array_chunk( $linhas, 200 ) as $lote ) {
@@ -198,8 +201,12 @@ final class Indice {
 			}
 			$colunas = implode( ',', array_keys( self::COLUNAS ) ) . ',atualizado_em';
 			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQL.NotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare, PluginCheck.Security.DirectDB.UnescapedDBParameter -- colunas e marcadores fixos, montados acima.
-			$wpdb->query( $wpdb->prepare( "INSERT INTO %i ({$colunas}) VALUES " . implode( ',', $marcadores ), array_merge( array( $tabela ), $valores ) ) );
+			if ( false === $wpdb->query( $wpdb->prepare( "INSERT INTO %i ({$colunas}) VALUES " . implode( ',', $marcadores ), array_merge( array( $tabela ), $valores ) ) ) ) {
+				$wpdb->query( 'ROLLBACK' ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- desfaz a troca.
+				return 0;
+			}
 		}
+		$wpdb->query( 'COMMIT' ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- fim da troca.
 
 		update_option( self::OPCAO_DATA, time(), false );
 		update_option( self::OPCAO_FONTES, $contagens, false );

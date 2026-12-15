@@ -55,7 +55,7 @@ final class Fotos {
 		$dia    = '' !== $dia ? $dia : wp_date( 'Y-m-d' );
 		$total  = 0;
 		$tabela = self::tabela();
-		foreach ( array_chunk( $valores, 300, true ) as $lote ) {
+		foreach ( array_chunk( self::unir( $valores ), 300, true ) as $lote ) {
 			$marcadores = array();
 			$dados      = array( $tabela );
 			foreach ( $lote as $chave => $valor ) {
@@ -66,6 +66,29 @@ final class Fotos {
 			$total += (int) $wpdb->query( $wpdb->prepare( 'REPLACE INTO %i (tipo,chave,dia,valor) VALUES ' . implode( ',', $marcadores ), $dados ) );
 		}
 		return $total;
+	}
+
+	/**
+	 * Soma as chaves que o banco considera iguais (a coluna ignora maiúsculas, acentos e espaços no fim).
+	 *
+	 * Sem isso, "previsão" e "Previsao" no mesmo dia viram uma linha só e o REPLACE guarda só o último valor.
+	 *
+	 * @param array<string,int> $valores Chave => valor.
+	 * @return array<string,int>
+	 */
+	private static function unir( array $valores ): array {
+		$unidos = array();
+		$nomes  = array();
+		foreach ( $valores as $chave => $valor ) {
+			$chave = mb_substr( (string) $chave, 0, 100 );
+			$id    = mb_strtolower( remove_accents( rtrim( $chave ) ) );
+			if ( ! isset( $nomes[ $id ] ) ) {
+				$nomes[ $id ]  = $chave;
+				$unidos[ $id ] = 0;
+			}
+			$unidos[ $id ] += (int) $valor;
+		}
+		return array_combine( array_values( $nomes ), array_values( $unidos ) );
 	}
 
 	/**

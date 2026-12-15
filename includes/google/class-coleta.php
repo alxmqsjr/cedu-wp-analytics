@@ -186,7 +186,7 @@ final class Coleta {
 	 * @return true|WP_Error
 	 */
 	public static function coletar_ga4( string $de, string $ate ) {
-		if ( '' === Cliente::propriedade() ) {
+		if ( '' === Cliente::propriedade() || $de > $ate ) {
 			return true;
 		}
 		foreach ( self::GA4 as $tipo => list( $dimensao, $metricas, $n ) ) {
@@ -307,7 +307,7 @@ final class Coleta {
 	 * @return true|WP_Error
 	 */
 	public static function coletar_gsc( string $de, string $ate ) {
-		if ( '' === Cliente::site_gsc() ) {
+		if ( '' === Cliente::site_gsc() || $de > $ate ) { // No dia 1, o mês corrente ainda não tem dia completo.
 			return true;
 		}
 

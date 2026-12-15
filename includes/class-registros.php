@@ -17,7 +17,7 @@ defined( 'ABSPATH' ) || exit;
  * - busca / busca_vazia: termo buscado (normalizado) e se voltou sem resultado;
  * - 404 / 404_origem / 404_robo: caminho não encontrado, de onde veio a visita (só o domínio) e quantos eram robôs.
  *
- * Termos que parecem e-mail, CPF ou telefone são trocados por um marcador. Buscas e 404 ficam guardados por 400 dias.
+ * Termos que parecem e-mail, CPF ou telefone são trocados por um marcador. Buscas e 404 ficam guardados por 730 dias (24 meses).
  */
 final class Registros {
 
@@ -135,7 +135,7 @@ final class Registros {
 			}
 			$uri     = isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '';
 			$caminho = (string) wp_parse_url( $uri, PHP_URL_PATH );
-			$caminho = self::sem_dados_pessoais( mb_substr( rawurldecode( '' !== $caminho ? $caminho : '/' ), 0, 100 ), false );
+			$caminho = self::sem_dados_pessoais( mb_substr( wp_check_invalid_utf8( rawurldecode( '' !== $caminho ? $caminho : '/' ), true ), 0, 100 ), false );
 			self::somar_limitado( '404', $caminho );
 
 			$ref    = wp_get_raw_referer();
