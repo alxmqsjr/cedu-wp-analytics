@@ -35,7 +35,7 @@ final class Sobre extends Modulo {
 		Visao::abrir_cartao( 'CEdu WP Analytics ' . VERSAO );
 		echo '<img class="cwpa-logo-completo" src="' . esc_url( plugin_dir_url( ARQUIVO ) . 'assets/img/logo.svg' ) . '" alt="CEdu WP Analytics" width="340" height="120">';
 		echo '<p>' . esc_html( sprintf( /* translators: %s: nome do portal. */ __( 'Painel de dados do portal %s para administradores, com download de planilhas de qualquer recorte em XLSX ou CSV.', 'cedu-wp-analytics' ), wp_specialchars_decode( (string) get_bloginfo( 'name' ), ENT_QUOTES ) ) ) . '</p>';
-		echo '<p>' . esc_html__( 'Autor:', 'cedu-wp-analytics' ) . ' <a href="https://github.com/alxmqsjr" target="_blank" rel="noopener noreferrer">Alexandre Marques</a> · <a href="mailto:alxmqsjr@gmail.com">alxmqsjr@gmail.com</a></p>';
+		echo '<p>' . esc_html__( 'Autor:', 'cedu-wp-analytics' ) . ' <a href="https://alxmqsjr.com.br" target="_blank" rel="noopener noreferrer">Alexandre Marques</a> · <a href="mailto:alxmqsjr@gmail.com">alxmqsjr@gmail.com</a></p>';
 		Visao::fechar_cartao();
 
 		Visao::abrir_cartao( __( 'Privacidade e segurança', 'cedu-wp-analytics' ) );

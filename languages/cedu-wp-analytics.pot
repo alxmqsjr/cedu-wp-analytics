@@ -39,7 +39,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: cedu-wp-analytics.php
-msgid "https://github.com/alxmqsjr"
+msgid "https://alxmqsjr.com.br"
 msgstr ""
 
 #: admin/class-admin.php:60

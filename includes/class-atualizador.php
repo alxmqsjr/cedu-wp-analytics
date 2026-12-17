@@ -101,7 +101,7 @@ final class Atualizador {
 			'name'          => 'CEdu WP Analytics',
 			'slug'          => self::SLUG,
 			'version'       => $versao['versao'],
-			'author'        => '<a href="https://github.com/alxmqsjr">Alexandre Marques</a>',
+			'author'        => '<a href="https://alxmqsjr.com.br">Alexandre Marques</a>',
 			'homepage'      => 'https://github.com/' . self::REPOSITORIO,
 			'requires'      => '6.6',
 			'requires_php'  => '8.1',

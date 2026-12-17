@@ -3,11 +3,11 @@
  * Plugin Name:       CEdu WP Analytics
  * Plugin URI:        https://github.com/alxmqsjr/cedu-wp-analytics
  * Description:       Painel de dados do portal para administradores: indicadores, gráficos e tabelas com filtros, e exportação de qualquer recorte em XLSX ou CSV.
- * Version:           1.0.2
+ * Version:           1.0.3
  * Requires at least: 6.6
  * Requires PHP:      8.1
  * Author:            Alexandre Marques
- * Author URI:        https://github.com/alxmqsjr
+ * Author URI:        https://alxmqsjr.com.br
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       cedu-wp-analytics
@@ -22,7 +22,7 @@ namespace CeduWPA;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSAO    = '1.0.2';
+const VERSAO    = '1.0.3';
 const VERSAO_BD = '7';
 const ARQUIVO   = __FILE__;
 const DIR       = __DIR__;
