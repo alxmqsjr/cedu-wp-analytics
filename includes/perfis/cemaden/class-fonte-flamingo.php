@@ -66,7 +66,7 @@ final class Fonte_Flamingo extends Fonte {
 					),
 				)
 			);
-			update_meta_cache( 'post', $ids );
+			_prime_post_caches( $ids, false );
 
 			foreach ( $ids as $id ) {
 				$post    = get_post( $id );

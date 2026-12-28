@@ -111,6 +111,7 @@ final class Instituicoes {
 				'autor'     => (int) $post->post_author,
 				'inep'      => strlen( $inep ) >= 6,
 				'cnpj'      => strlen( $cnpj ) === 14,
+				'codigos'   => self::codigos( $inep, $cnpj ),
 				'app'       => 'yes' === $meta( 'accept_project' ),
 				'ponto'     => null !== self::ponto( $meta( 'geolocalizacao' ) ),
 				'legada'    => '' !== (string) $meta( 'table_name' ),
@@ -147,6 +148,19 @@ final class Instituicoes {
 			return $m[0];
 		}
 		return $post->post_date ? (string) $post->post_date : null;
+	}
+
+	/**
+	 * INEP e CNPJ completos (8 e 14 dígitos), para comparar com os do Moodle.
+	 *
+	 * @param string $inep INEP como digitado.
+	 * @param string $cnpj CNPJ como digitado.
+	 * @return string[]
+	 */
+	public static function codigos( string $inep, string $cnpj ): array {
+		$inep = (string) preg_replace( '/\D+/', '', $inep );
+		$cnpj = (string) preg_replace( '/\D+/', '', $cnpj );
+		return array_merge( 8 === strlen( $inep ) ? array( $inep ) : array(), 14 === strlen( $cnpj ) ? array( $cnpj ) : array() );
 	}
 
 	/**

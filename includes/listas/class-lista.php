@@ -19,7 +19,7 @@ defined( 'ABSPATH' ) || exit;
  * Formato de uma coluna (em colunas()):
  *   'id' => array(
  *       'rotulo'        => 'Texto do cabeçalho',
- *       'tipo'          => 'texto'|'numero'|'decimal'|'data'|'bool'|'url',
+ *       'tipo'          => 'texto'|'selo'|'numero'|'decimal'|'data'|'bool'|'url',
  *       'privacidade'   => 'publico'|'pessoal'|'sensivel' (padrão: publico),
  *       'visivel'       => true|false (aparece na tabela da tela; padrão: true),
  *       'pseudonimizar' => true|false (na exportação anonimizada, vira um código estável),
@@ -205,7 +205,7 @@ abstract class Lista {
 						array_filter(
 							$colunas,
 							static function ( $c ) {
-								return in_array( $c['tipo'] ?? 'texto', array( 'texto', 'url' ), true );
+								return in_array( $c['tipo'] ?? 'texto', array( 'texto', 'selo', 'url' ), true );
 							}
 						)
 					);

@@ -63,6 +63,31 @@ final class Usuarios {
 	}
 
 	/**
+	 * Selo de quem tem matrícula em algum curso.
+	 *
+	 * @param array $usuario Linha de linhas().
+	 * @return string "Matriculado", "Certificado" ou vazio.
+	 */
+	public static function selo_curso( array $usuario ): string {
+		if ( ! $usuario['cursos'] ) {
+			return '';
+		}
+		return $usuario['certificados'] ? __( 'Certificado', 'cedu-wp-analytics' ) : __( 'Matriculado', 'cedu-wp-analytics' );
+	}
+
+	/**
+	 * Opções de filtro do selo.
+	 *
+	 * @return array<string,string>
+	 */
+	public static function opcoes_curso(): array {
+		return array(
+			__( 'Matriculado', 'cedu-wp-analytics' ) => __( 'Matriculado, sem certificado', 'cedu-wp-analytics' ),
+			__( 'Certificado', 'cedu-wp-analytics' ) => __( 'Com certificado', 'cedu-wp-analytics' ),
+		);
+	}
+
+	/**
 	 * Todos os usuários.
 	 *
 	 * @return array<int,array>
@@ -109,13 +134,16 @@ final class Usuarios {
 				'telefone'     => '',
 				'cpf'          => '',
 				'vinculos'     => array(),
+				'cursos'       => array(),
+				'certificados' => 0,
 			);
 
 			/**
 			 * Dados do usuário que dependem do site (cargo, contato, instituições).
 			 *
-			 * @param array    $extras  Chaves: cargo, cargo_grupo, telefone, cpf e vinculos (lista de
-			 *                          array( nome, tipo, uf, municipio, ibge, regiao )).
+			 * @param array    $extras  Chaves: cargo, cargo_grupo, telefone, cpf, vinculos (lista de
+			 *                          array( nome, tipo, uf, municipio, ibge, regiao )), cursos (nomes) e
+			 *                          certificados (quantidade).
 			 * @param \WP_User $usuario Usuário.
 			 */
 			$extras = (array) apply_filters( 'cedu_wpa_usuario_extras', array(), $u );

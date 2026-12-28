@@ -81,6 +81,8 @@ final class Textos {
 			'testado'               => __( 'Teste concluído.', 'cedu-wp-analytics' ),
 			'coletando'             => __( 'Coletando os últimos dias (pode levar um minuto)…', 'cedu-wp-analytics' ),
 			'coletado'              => __( 'Coleta concluída.', 'cedu-wp-analytics' ),
+			'lendoMoodle'           => __( 'Lendo o Moodle…', 'cedu-wp-analytics' ),
+			'lidoMoodle'            => __( 'Dados atualizados.', 'cedu-wp-analytics' ),
 		);
 	}
 }

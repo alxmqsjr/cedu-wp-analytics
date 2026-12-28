@@ -30,7 +30,7 @@ final class Lista_Usuarios extends Lista {
 
 	/** {@inheritDoc} */
 	public function descricao(): string {
-		return __( 'Nome, login, e-mail, telefone e CPF não aparecem na tela: só saem na exportação, se forem marcados. Usuários com mais de uma instituição mostram todas, separadas por " | ".', 'cedu-wp-analytics' );
+		return __( 'Login, telefone e CPF não aparecem na tela: só saem na exportação, se forem marcados. Usuários com mais de uma instituição mostram todas, separadas por " | ".', 'cedu-wp-analytics' );
 	}
 
 	/** {@inheritDoc} */
@@ -56,6 +56,11 @@ final class Lista_Usuarios extends Lista {
 				'rotulo' => __( 'Id', 'cedu-wp-analytics' ),
 				'tipo'   => 'numero',
 			),
+			'curso'            => array(
+				'rotulo' => __( 'Curso no Moodle', 'cedu-wp-analytics' ),
+				'tipo'   => 'selo',
+			),
+			'cursos'           => $texto( __( 'Cursos no Moodle (nomes)', 'cedu-wp-analytics' ), false ),
 			'papel'            => $texto( __( 'Papel', 'cedu-wp-analytics' ) ),
 			'cadastro'         => array(
 				'rotulo' => __( 'Cadastro', 'cedu-wp-analytics' ),
@@ -88,8 +93,8 @@ final class Lista_Usuarios extends Lista {
 				'visivel' => false,
 			),
 		);
-		// Nome e e-mail logo depois do id.
-		return array_merge( array_intersect_key( $colunas, array_flip( array( 'id', 'nome', 'email' ) ) ), $colunas );
+		// Nome, selo e e-mail logo depois do id.
+		return array_merge( array_flip( array( 'id', 'nome', 'curso', 'email' ) ), $colunas );
 	}
 
 	/** {@inheritDoc} */
@@ -116,6 +121,11 @@ final class Lista_Usuarios extends Lista {
 				'tipo'   => 'select',
 				'modo'   => 'contem',
 				'opcoes' => $valores( 'papel', true ),
+			),
+			'curso'       => array(
+				'rotulo' => __( 'Curso no Moodle', 'cedu-wp-analytics' ),
+				'tipo'   => 'select',
+				'opcoes' => Usuarios::opcoes_curso() + array( '__vazio' => __( '(nenhum)', 'cedu-wp-analytics' ) ),
 			),
 			'situacao'    => array(
 				'rotulo' => __( 'Situação', 'cedu-wp-analytics' ),
@@ -172,6 +182,8 @@ final class Lista_Usuarios extends Lista {
 			};
 			$saida[] = array(
 				'id'               => $u['id'],
+				'curso'            => Usuarios::selo_curso( $u ),
+				'cursos'           => implode( ' | ', $u['cursos'] ),
 				'papel'            => $u['papel'],
 				'cadastro'         => $u['cadastro'],
 				'ultimo_login'     => $u['ultimo_login'],

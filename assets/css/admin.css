@@ -258,6 +258,16 @@
 	font-size: 12px;
 }
 
+.cwpa-troca dt {
+	margin-top: 10px;
+	font-weight: 600;
+}
+
+.cwpa-troca dd {
+	max-width: 75ch;
+	margin: 2px 0 0;
+}
+
 /* Selos e alertas */
 
 .cwpa-selo {
@@ -400,6 +410,11 @@
 	display: flex;
 	flex-direction: column;
 	gap: 3px;
+}
+
+.cwpa-filtro,
+.cwpa-filtro select {
+	max-width: 100%;
 }
 
 .cwpa-filtro label {

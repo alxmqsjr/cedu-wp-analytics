@@ -110,7 +110,10 @@ final class Mapa {
 			echo '<i class="cwpa-nivel-' . esc_attr( (string) $i ) . '"></i>';
 		}
 		echo '<span>' . esc_html( Formato::numero( $maximo ) ) . '</span>';
-		echo '<span class="cwpa-mapa-legenda-ponto">' . esc_html__( '● município (tamanho pela quantidade)', 'cedu-wp-analytics' ) . '</span></div>';
+		if ( $por_municipio ) {
+			echo '<span class="cwpa-mapa-legenda-ponto">' . esc_html__( '● município (tamanho pela quantidade)', 'cedu-wp-analytics' ) . '</span>';
+		}
+		echo '</div>';
 		echo '</div>';
 	}
 }

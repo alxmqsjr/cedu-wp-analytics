@@ -45,6 +45,14 @@ final class Sobre extends Modulo {
 		echo '<li>' . esc_html__( 'Cada exportação é registrada (quem, quando, lista, filtros, colunas, linhas). O registro é guardado por cinco anos.', 'cedu-wp-analytics' ) . '</li>';
 		echo '<li>' . esc_html__( 'Os arquivos exportados não ficam no servidor: as partes temporárias ficam no banco e são apagadas em até duas horas.', 'cedu-wp-analytics' ) . '</li>';
 		echo '<li>' . esc_html__( 'Nomes e e-mails aparecem nas tabelas, que só administradores veem. CPF, gênero, raça/cor, IP e navegador nunca aparecem na tela. Na exportação, o administrador escolhe as colunas; a opção "anonimizado" remove as pessoais e troca identificadores por códigos.', 'cedu-wp-analytics' ) . '</li>';
+		/**
+		 * Trocas de dados com outros sistemas, descritas pelo perfil do site.
+		 *
+		 * @param string[] $textos Um texto por sistema.
+		 */
+		foreach ( (array) apply_filters( 'cedu_wpa_sobre_trocas', array() ) as $texto ) {
+			echo '<li>' . esc_html( $texto ) . '</li>';
+		}
 		echo '</ul>';
 		Visao::fechar_cartao();
 	}

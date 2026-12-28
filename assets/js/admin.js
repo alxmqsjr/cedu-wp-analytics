@@ -89,6 +89,8 @@
 		switch ( coluna.tipo ) {
 			case 'bool':
 				return el( 'span', { classe: valor ? 'cwpa-sim' : 'cwpa-nao', texto: valor ? T.sim : T.nao } );
+			case 'selo':
+				return el( 'span', { classe: 'cwpa-selo cwpa-selo-ok', texto: String( valor ) } );
 			case 'numero':
 				// Ids, anos e códigos (IBGE, id na fonte) sem separador de milhar: 2026, não 2.026.
 				if ( /^(id|ano|.*_id|.*ibge.*)$/.test( coluna.id ) ) {
@@ -636,6 +638,7 @@
 		'seguranca/arquivos': [ 'verificando', 'verificado' ],
 		'google/testar': [ 'testando', 'testado' ],
 		'google/coletar': [ 'coletando', 'coletado' ],
+		'formacao/atualizar': [ 'lendoMoodle', 'lidoMoodle' ],
 		'downloads/encurtar-ips': [ 'encurtando', 'encurtado' ],
 	};
 

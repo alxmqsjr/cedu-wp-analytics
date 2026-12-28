@@ -29,6 +29,7 @@ final class Instalador {
 		'cedu_wpa_tarefa_wporg',
 		'cedu_wpa_tarefa_midia',
 		'cedu_wpa_tarefa_integridade',
+		'cedu_wpa_tarefa_moodle',
 	);
 
 	/**

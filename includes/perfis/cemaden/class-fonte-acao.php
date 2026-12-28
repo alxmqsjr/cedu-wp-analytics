@@ -50,8 +50,9 @@ final class Fonte_Acao extends Fonte {
 				'order'          => 'ASC',
 			)
 		);
-		update_meta_cache( 'post', $ids );
-		update_object_term_cache( $ids, 'acao' );
+		// Tudo em bloco: sem isso seriam várias consultas por ação.
+		_prime_post_caches( $ids );
+		cache_users( array_unique( array_map( 'intval', wp_list_pluck( array_filter( array_map( 'get_post', $ids ) ), 'post_author' ) ) ) );
 
 		foreach ( $ids as $id ) {
 			$post       = get_post( $id );

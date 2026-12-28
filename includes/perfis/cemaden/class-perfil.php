@@ -11,6 +11,8 @@ namespace CeduWPA\Perfis\Cemaden;
 defined( 'ABSPATH' ) || exit;
 
 use CeduWPA\Campanhas\Indice;
+use CeduWPA\Plugin;
+use CeduWPA\Rest;
 
 /**
  * Tudo o que depende dos tipos de post, metas e formulários deste site fica nesta pasta.
@@ -65,6 +67,38 @@ final class Perfil {
 		add_filter( 'cedu_wpa_aviso_contadores', array( self::class, 'aviso_contadores' ) );
 		add_filter( 'cedu_wpa_tipos_participantes', array( self::class, 'tipos_participantes' ) );
 		add_filter( 'cedu_wpa_rotulo_tipo', array( self::class, 'rotulo_tipo' ), 10, 2 );
+		add_action( Formacao::TAREFA, array( Formacao::class, 'diaria' ) );
+		add_action( 'rest_api_init', array( self::class, 'rotas' ) );
+		add_filter( 'wp_privacy_personal_data_exporters', array( Formacao::class, 'exportadores' ) );
+		add_filter( 'cedu_wpa_sobre_trocas', array( self::class, 'trocas' ) );
+	}
+
+	/**
+	 * Descrição da troca com o Moodle, na tela Sobre.
+	 *
+	 * @param array $textos Textos.
+	 * @return array
+	 */
+	public static function trocas( array $textos ): array {
+		$textos[] = __( 'Troca com o Moodle (opcional): uma vez por dia, este site lê os cursos e as matrículas da plataforma de cursos, compara com as inscrições de campanha e devolve os totais e as inscrições dos estudantes. E-mail e CPF são comparados por códigos, sem trafegar em texto. Detalhes em Formação, no cartão "Conexão com o Moodle".', 'cedu-wp-analytics' );
+		return $textos;
+	}
+
+	/**
+	 * POST /formacao/atualizar: lê o Moodle e refaz o cruzamento.
+	 *
+	 * @return void
+	 */
+	public static function rotas(): void {
+		register_rest_route(
+			Rest::ESPACO,
+			'/formacao/atualizar',
+			array(
+				'methods'             => 'POST',
+				'callback'            => array( Formacao::class, 'atualizar' ),
+				'permission_callback' => array( Plugin::class, 'pode' ),
+			)
+		);
 	}
 
 	/**
@@ -108,7 +142,7 @@ final class Perfil {
 	}
 
 	/**
-	 * Dados do usuário que vêm deste site: cargo, contato e instituições (todas as de que ele é autor).
+	 * Dados do usuário que vêm deste site: cargo, contato, instituições (todas as de que ele é autor) e cursos no Moodle.
 	 *
 	 * @param array    $extras  Extras.
 	 * @param \WP_User $usuario Usuário.
@@ -135,20 +169,23 @@ final class Perfil {
 				'status'    => $inst['status'],
 			);
 		}
+		$formacao = Formacao::do_usuario( $usuario->ID );
 		return array_merge(
 			$extras,
 			array(
-				'cargo'       => $cargo,
-				'cargo_grupo' => self::grupo_cargo( $cargo ),
-				'telefone'    => trim( (string) get_user_meta( $usuario->ID, 'phone', true ) ),
-				'cpf'         => trim( (string) get_user_meta( $usuario->ID, 'document', true ) ),
-				'vinculos'    => $vinculos,
+				'cargo'        => $cargo,
+				'cargo_grupo'  => self::grupo_cargo( $cargo ),
+				'telefone'     => trim( (string) get_user_meta( $usuario->ID, 'phone', true ) ),
+				'cpf'          => trim( (string) get_user_meta( $usuario->ID, 'document', true ) ),
+				'vinculos'     => $vinculos,
+				'cursos'       => $formacao['cursos'] ?? array(),
+				'certificados' => $formacao['certificados'] ?? 0,
 			)
 		);
 	}
 
 	/**
-	 * Acrescenta Acervo depois de Usuários e Instituições (a Rede) depois de Campanhas, se o tipo "organizacao" existir.
+	 * Acrescenta Acervo depois de Usuários e Instituições (a Rede) e Formação depois de Campanhas, se o tipo "organizacao" existir.
 	 *
 	 * @param array $modulos Módulos.
 	 * @return array
@@ -165,6 +202,7 @@ final class Perfil {
 			}
 			if ( 'campanhas' === $modulo->slug() ) {
 				$saida[] = new Modulo_Rede();
+				$saida[] = new Modulo_Formacao();
 			}
 		}
 		return $saida;

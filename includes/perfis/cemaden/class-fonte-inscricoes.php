@@ -47,8 +47,7 @@ final class Fonte_Inscricoes extends Fonte {
 				'order'          => 'ASC',
 			)
 		);
-		update_meta_cache( 'post', $ids );
-		update_object_term_cache( $ids, 'inscricoes' );
+		_prime_post_caches( $ids );
 
 		foreach ( $ids as $id ) {
 			$post    = get_post( $id );
